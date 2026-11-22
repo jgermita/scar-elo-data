@@ -2759,7 +2759,9 @@
             "bot_url": "https://www.robotcombatevents.com/groups/4504/resources/22459",
             "team_url": "https://www.robotcombatevents.com/groups/4504",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/22459/Spinning_Sand-d-rce-icon.gif",
-            "weapons": []
+            "weapons": [
+                "Spinner"
+            ]
         },
         "Milk": {
             "team": "STUPID robots",
@@ -3674,7 +3676,9 @@
             "bot_url": "https://www.robotcombatevents.com/groups/11106/resources/25435",
             "team_url": "https://www.robotcombatevents.com/groups/11106",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/25435/5098A56E-A936-4C84-BE7A-B232DB5A9BA2.jpg",
-            "weapons": []
+            "weapons": [
+                "Spinner"
+            ]
         },
         "Dracula's Revenge": {
             "team": "ACE Robotics @ UCI",
@@ -3708,7 +3712,9 @@
             "bot_url": "https://www.robotcombatevents.com/groups/10522/resources/24349",
             "team_url": "https://www.robotcombatevents.com/groups/10522",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/24349/Screenshot_2026-04-28_121054.png",
-            "weapons": []
+            "weapons": [
+                "Spinner"
+            ]
         },
         "Scout": {
             "team": "Team Peariso",
@@ -3873,7 +3879,9 @@
             "bot_url": "https://www.robotcombatevents.com/groups/14668/resources/34013",
             "team_url": "https://www.robotcombatevents.com/groups/14668",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/34013/Furious_2.1.jpg",
-            "weapons": []
+            "weapons": [
+                "Spinner"
+            ]
         },
         "Asymite": {
             "team": "Team Alambalamb",
@@ -3936,7 +3944,9 @@
             "bot_url": "https://www.robotcombatevents.com/groups/19558/resources/39607",
             "team_url": "https://www.robotcombatevents.com/groups/19558",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/39607/IMG_5614.jpeg",
-            "weapons": []
+            "weapons": [
+                "Spinner"
+            ]
         },
         "Fligum": {
             "team": "Pryton",
@@ -3950,14 +3960,18 @@
             "bot_url": "https://www.robotcombatevents.com/groups/11748/resources/34034",
             "team_url": "https://www.robotcombatevents.com/groups/11748",
             "img_url": "https://www.robotcombatevents.com/assets/RCELogo-e342c43944dc31af35375e9aa523b4aa8ee5856dcd3d53d3b59e73dc64f06a89.png",
-            "weapons": []
+            "weapons": [
+                "Lifter"
+            ]
         },
         "Loadout": {
             "team": "Wedge bot army",
             "bot_url": "https://www.robotcombatevents.com/groups/11748/resources/28405",
             "team_url": "https://www.robotcombatevents.com/groups/11748",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/28405/WIN_20260713_21_56_24_Pro.jpg",
-            "weapons": []
+            "weapons": [
+                "Wedge"
+            ]
         },
         "TIPSYDANGER": {
             "team": "CSBB",
@@ -3971,7 +3985,9 @@
             "bot_url": "https://www.robotcombatevents.com/groups/17572/resources/34704",
             "team_url": "https://www.robotcombatevents.com/groups/17572",
             "img_url": "https://www.robotcombatevents.com/assets/RCELogo-e342c43944dc31af35375e9aa523b4aa8ee5856dcd3d53d3b59e73dc64f06a89.png",
-            "weapons": []
+            "weapons": [
+                "Spinner"
+            ]
         },
         "CR01-Penelope": {
             "team": "FHDA Combat Robotics",
@@ -4146,105 +4162,139 @@
             "bot_url": "https://www.robotcombatevents.com/groups/14281/resources/34028",
             "team_url": "https://www.robotcombatevents.com/groups/14281",
             "img_url": "https://www.robotcombatevents.com/assets/RCELogo-e342c43944dc31af35375e9aa523b4aa8ee5856dcd3d53d3b59e73dc64f06a89.png",
-            "weapons": []
+            "weapons": [
+                "Spinner"
+            ]
         },
         "Corn Pop": {
             "team": "STUPID robots",
             "bot_url": "https://www.robotcombatevents.com/groups/2317/resources/27407",
             "team_url": "https://www.robotcombatevents.com/groups/2317",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/27407/IMG_20260906_164559.jpg",
-            "weapons": []
+            "weapons": [
+                "Spinner"
+            ]
         },
         "SHPEbox": {
             "team": "RoboSHPE",
             "bot_url": "https://www.robotcombatevents.com/groups/19565/resources/39694",
             "team_url": "https://www.robotcombatevents.com/groups/19565",
             "img_url": "https://www.robotcombatevents.com/assets/RCELogo-e342c43944dc31af35375e9aa523b4aa8ee5856dcd3d53d3b59e73dc64f06a89.png",
-            "weapons": []
+            "weapons": [
+                "Spinner",
+                "University"
+            ]
         },
         "Vengeance": {
             "team": "Fedora Combat Robotics",
             "bot_url": "https://www.robotcombatevents.com/groups/17376/resources/39762",
             "team_url": "https://www.robotcombatevents.com/groups/17376",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/39762/VengeanceLogo.png",
-            "weapons": []
+            "weapons": [
+                "Spinner"
+            ]
         },
         "DUMPSTER DIVER": {
             "team": "Team Hangry",
             "bot_url": "https://www.robotcombatevents.com/groups/17386/resources/39766",
             "team_url": "https://www.robotcombatevents.com/groups/17386",
             "img_url": "https://www.robotcombatevents.com/assets/RCELogo-e342c43944dc31af35375e9aa523b4aa8ee5856dcd3d53d3b59e73dc64f06a89.png",
-            "weapons": []
+            "weapons": [
+                "Spinner"
+            ]
         },
         "The King's Hammer": {
             "team": "The Royal Smiths",
             "bot_url": "https://www.robotcombatevents.com/groups/18793/resources/37740",
             "team_url": "https://www.robotcombatevents.com/groups/18793",
             "img_url": "https://www.robotcombatevents.com/assets/RCELogo-e342c43944dc31af35375e9aa523b4aa8ee5856dcd3d53d3b59e73dc64f06a89.png",
-            "weapons": []
+            "weapons": [
+                "Spinner"
+            ]
         },
         "Accretion Disk": {
             "team": "Highlander Combat Robotics",
             "bot_url": "https://www.robotcombatevents.com/groups/19611/resources/39776",
             "team_url": "https://www.robotcombatevents.com/groups/19611",
             "img_url": "https://www.robotcombatevents.com/assets/RCELogo-e342c43944dc31af35375e9aa523b4aa8ee5856dcd3d53d3b59e73dc64f06a89.png",
-            "weapons": []
+            "weapons": [
+                "Spinner",
+                "University"
+            ]
         },
         "Janky": {
             "team": "Caltech Robotics Team",
             "bot_url": "https://www.robotcombatevents.com/groups/11617/resources/39785",
             "team_url": "https://www.robotcombatevents.com/groups/11617",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/39785/Janky.png",
-            "weapons": []
+            "weapons": [
+                "Spinner"
+            ]
         },
         "Melty": {
             "team": "Combat Robotics at UCR",
             "bot_url": "https://www.robotcombatevents.com/groups/19620/resources/39790",
             "team_url": "https://www.robotcombatevents.com/groups/19620",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/39790/melty.png",
-            "weapons": []
+            "weapons": [
+                "Other",
+                "University"
+            ]
         },
         "PARTY  POOPER": {
             "team": "KILLJOY",
             "bot_url": "https://www.robotcombatevents.com/groups/10643/resources/39719",
             "team_url": "https://www.robotcombatevents.com/groups/10643",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/39719/Party_Pooper_Anime.jpg",
-            "weapons": []
+            "weapons": [
+                "Spinner"
+            ]
         },
         "Alien": {
             "team": "Restart Robotics",
             "bot_url": "https://www.robotcombatevents.com/groups/1174/resources/26700",
             "team_url": "https://www.robotcombatevents.com/groups/1174",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/26700/new_3_.png",
-            "weapons": []
+            "weapons": [
+                "Spinner"
+            ]
         },
         "Ploober": {
             "team": "Full Send",
             "bot_url": "https://www.robotcombatevents.com/groups/3092/resources/39635",
             "team_url": "https://www.robotcombatevents.com/groups/3092",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/39635/IMG_9931.jpg",
-            "weapons": []
+            "weapons": [
+                "Spinner"
+            ]
         },
         "Suprise!": {
             "team": "LCEC",
             "bot_url": "https://www.robotcombatevents.com/groups/11122/resources/39796",
             "team_url": "https://www.robotcombatevents.com/groups/11122",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/39796/Screenshot_2026-10-20_161421.png",
-            "weapons": []
+            "weapons": [
+                "Spinner"
+            ]
         },
         "bot-1": {
             "team": "Combat Robotics at UC Riverside",
             "bot_url": "https://www.robotcombatevents.com/groups/19622/resources/39800",
             "team_url": "https://www.robotcombatevents.com/groups/19622",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/39800/bot-picture.png",
-            "weapons": []
+            "weapons": [
+                "Spinner",
+                "University"
+            ]
         },
         "Turbulence ST": {
             "team": "Bridge Combat Robot",
             "bot_url": "https://www.robotcombatevents.com/groups/19558/resources/39907",
             "team_url": "https://www.robotcombatevents.com/groups/19558",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/39907/IMG_5743.jpeg",
-            "weapons": []
+            "weapons": [
+                "Spinner"
+            ]
         },
         "Vanta": {
             "team": "Team Kodiak",
@@ -4574,7 +4624,9 @@
             "bot_url": "https://www.robotcombatevents.com/groups/2317/resources/12288",
             "team_url": "https://www.robotcombatevents.com/groups/2317",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/12288/IMG_20260909_165507.jpg",
-            "weapons": []
+            "weapons": [
+                "Clamper"
+            ]
         },
         "Baby aggression": {
             "team": "Team Reaper",
@@ -5024,7 +5076,9 @@
             "bot_url": "https://www.robotcombatevents.com/groups/11397/resources/25522",
             "team_url": "https://www.robotcombatevents.com/groups/11397",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/25522/1000046536.jpg",
-            "weapons": []
+            "weapons": [
+                "Spinner"
+            ]
         },
         "WIP": {
             "team": "Bravo Zulu",
@@ -5343,7 +5397,10 @@
             "bot_url": "https://www.robotcombatevents.com/groups/9487/resources/26195",
             "team_url": "https://www.robotcombatevents.com/groups/9487",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/26195/sdfsdf.png",
-            "weapons": []
+            "weapons": [
+                "Spinner",
+                "University"
+            ]
         },
         "Golden Wind": {
             "team": "RC Robotics",
@@ -5425,7 +5482,9 @@
             "bot_url": "https://www.robotcombatevents.com/groups/10312/resources/22661",
             "team_url": "https://www.robotcombatevents.com/groups/10312",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/22661/IMG_3145.jpeg",
-            "weapons": []
+            "weapons": [
+                "Clamper"
+            ]
         },
         "Bacon n' Eggs": {
             "team": "KILLJOY",
@@ -5509,21 +5568,28 @@
             "bot_url": "https://www.robotcombatevents.com/groups/8408/resources/26040",
             "team_url": "https://www.robotcombatevents.com/groups/8408",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/26040/IMG_1285.jpeg",
-            "weapons": []
+            "weapons": [
+                "Spinner"
+            ]
         },
         "mrrp": {
             "team": "Flagship Combat Robotics (ASME at UCLA)",
             "bot_url": "https://www.robotcombatevents.com/groups/1145/resources/39634",
             "team_url": "https://www.robotcombatevents.com/groups/1145",
             "img_url": "https://www.robotcombatevents.com/assets/RCELogo-e342c43944dc31af35375e9aa523b4aa8ee5856dcd3d53d3b59e73dc64f06a89.png",
-            "weapons": []
+            "weapons": [
+                "Spinner",
+                "Wedge"
+            ]
         },
         "B-yond Repair": {
             "team": "Team Krusher",
             "bot_url": "https://www.robotcombatevents.com/groups/2561/resources/24037",
             "team_url": "https://www.robotcombatevents.com/groups/2561",
             "img_url": "https://www.robotcombatevents.com/assets/RCELogo-e342c43944dc31af35375e9aa523b4aa8ee5856dcd3d53d3b59e73dc64f06a89.png",
-            "weapons": []
+            "weapons": [
+                "Spinner"
+            ]
         },
         "Shinbreaker_V3": {
             "team": "3lb Combat Robotics (ASME @ UCLA)",
@@ -5537,7 +5603,9 @@
             "bot_url": "https://www.robotcombatevents.com/groups/19813/resources/40343",
             "team_url": "https://www.robotcombatevents.com/groups/19813",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/40343/IMG_4598.jpg",
-            "weapons": []
+            "weapons": [
+                "Other"
+            ]
         }
     },
     "3lb": {
