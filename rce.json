@@ -434,7 +434,9 @@
             "bot_url": "https://www.robotcombatevents.com/groups/1800/resources/28608",
             "team_url": "https://www.robotcombatevents.com/groups/1800",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/28608/Opossum_Party_of_One_under_1MB.jpg",
-            "weapons": []
+            "weapons": [
+                "Spinner"
+            ]
         },
         "MantaRay": {
             "team": "Shadow Combat Robotics",
@@ -456,6 +458,24 @@
             "team_url": "https://www.robotcombatevents.com/groups/613",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/29853/firefly-output-1789060419181.jpg",
             "weapons": []
+        },
+        "Drippy": {
+            "team": "Orange Eyeball Slicers",
+            "bot_url": "https://www.robotcombatevents.com/groups/416/resources/40567",
+            "team_url": "https://www.robotcombatevents.com/groups/416",
+            "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/40567/Drippy.png",
+            "weapons": [
+                "Spinner"
+            ]
+        },
+        "Calvin": {
+            "team": "Team Wedges",
+            "bot_url": "https://www.robotcombatevents.com/groups/978/resources/40700",
+            "team_url": "https://www.robotcombatevents.com/groups/978",
+            "img_url": "https://www.robotcombatevents.com/assets/RCELogo-e342c43944dc31af35375e9aa523b4aa8ee5856dcd3d53d3b59e73dc64f06a89.png",
+            "weapons": [
+                "Spinner"
+            ]
         }
     },
     "1lb": {
@@ -7335,6 +7355,22 @@
             "weapons": [
                 "Spinner"
             ]
+        },
+        "Bigbone": {
+            "team": "Wishbone",
+            "bot_url": "https://www.robotcombatevents.com/groups/15130/resources/39631",
+            "team_url": "https://www.robotcombatevents.com/groups/15130",
+            "img_url": "https://www.robotcombatevents.com/assets/RCELogo-e342c43944dc31af35375e9aa523b4aa8ee5856dcd3d53d3b59e73dc64f06a89.png",
+            "weapons": []
+        },
+        "ShyGuy": {
+            "team": "Billy Norton II",
+            "bot_url": "https://www.robotcombatevents.com/groups/19909/resources/40703",
+            "team_url": "https://www.robotcombatevents.com/groups/19909",
+            "img_url": "https://www.robotcombatevents.com/assets/RCELogo-e342c43944dc31af35375e9aa523b4aa8ee5856dcd3d53d3b59e73dc64f06a89.png",
+            "weapons": [
+                "Spinner"
+            ]
         }
     },
     "30lb_sportsman": {
@@ -7421,6 +7457,34 @@
             "team_url": "https://www.robotcombatevents.com/groups/5164",
             "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/28591/RCE_Fulcrum.png",
             "weapons": []
+        },
+        "Moose": {
+            "team": "Crux Robotics",
+            "bot_url": "https://www.robotcombatevents.com/groups/2204/resources/39632",
+            "team_url": "https://www.robotcombatevents.com/groups/2204",
+            "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/39632/7441.png",
+            "weapons": [
+                "Lifter"
+            ]
+        },
+        "Corpus Catllosum": {
+            "team": "Team Wedges",
+            "bot_url": "https://www.robotcombatevents.com/groups/978/resources/40340",
+            "team_url": "https://www.robotcombatevents.com/groups/978",
+            "img_url": "https://www.robotcombatevents.com/assets/RCELogo-e342c43944dc31af35375e9aa523b4aa8ee5856dcd3d53d3b59e73dc64f06a89.png",
+            "weapons": [
+                "Lifter"
+            ]
+        },
+        "Barrier": {
+            "team": "Level 5 Robotics",
+            "bot_url": "https://www.robotcombatevents.com/groups/318/resources/40657",
+            "team_url": "https://www.robotcombatevents.com/groups/318",
+            "img_url": "https://images.robotcombatevents.com/uploads/resource/photo/40657/images.jpeg",
+            "weapons": [
+                "Lifter",
+                "Other"
+            ]
         }
     },
     "150g Full Combat": {
