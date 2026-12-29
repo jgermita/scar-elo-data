@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-12-28T08:55:57.661681",
+    "generated_at": "2026-12-29T10:05:40.912924",
     "generator": "SCAR_ELO Calculator",
     "version": "1.0"
   },
   "weight_classes": {
     "150g": {
       "metadata": {
-        "generated_at": "2026-12-28T08:54:30.534070",
+        "generated_at": "2026-12-29T10:04:14.442499",
         "generator": "SCAR_ELO Calculator",
         "version": "1.0",
         "elo_parameters": {
@@ -78,27 +78,27 @@
             1559,
             1569,
             1580,
-            1590,
+            1589,
             1600,
             1586,
             1598,
             1610,
-            1624,
-            1605,
+            1623,
+            1604,
             1620,
             1602,
             1614,
             1626,
-            1640,
+            1639,
             1623,
             1636,
-            1621,
+            1620,
             1632,
             1643,
             1657,
-            1637,
-            1651,
-            1664,
+            1636,
+            1650,
+            1663,
             1673,
             1684,
             1664,
@@ -167,30 +167,30 @@
             1528,
             1530,
             1532,
-            1534,
+            1533,
             1538,
             1533,
-            1528,
+            1527,
             1537,
-            1548,
+            1547,
             1536,
             1546,
             1557,
             1545,
             1556,
-            1567,
-            1578,
+            1566,
+            1577,
             1564,
             1578,
             1565,
-            1579,
+            1578,
             1592,
-            1574,
+            1573,
             1588,
             1603,
             1587,
             1599,
-            1613,
+            1612,
             1626,
             1642,
             1658,
@@ -269,7 +269,7 @@
         },
         {
           "name": "‘merica",
-          "current_rating": 1569,
+          "current_rating": 1568,
           "fights": 20,
           "tier": "A",
           "rating_history": [
@@ -286,14 +286,14 @@
             1551,
             1535,
             1516,
-            1531,
+            1530,
             1547,
             1562,
             1576,
             1558,
             1571,
-            1588,
-            1569
+            1587,
+            1568
           ]
         },
         {
@@ -365,7 +365,7 @@
             1514,
             1516,
             1517,
-            1515,
+            1516,
             1517,
             1519,
             1517,
@@ -380,7 +380,7 @@
             1521,
             1536,
             1520,
-            1536,
+            1535,
             1551,
             1566,
             1551,
@@ -408,7 +408,7 @@
             1493,
             1495,
             1482,
-            1471,
+            1472,
             1489,
             1505,
             1521,
@@ -477,7 +477,7 @@
             1538,
             1549,
             1563,
-            1576,
+            1575,
             1559,
             1540
           ]
@@ -491,24 +491,24 @@
             1500,
             1489,
             1478,
-            1490,
+            1491,
             1480,
             1467,
             1485,
             1470,
             1486,
             1501,
-            1485,
+            1486,
             1501,
             1490,
-            1505,
+            1506,
             1490,
             1507,
             1522,
             1511,
             1533,
             1551,
-            1566,
+            1567,
             1551,
             1563,
             1546,
@@ -552,7 +552,7 @@
             1515,
             1531,
             1546,
-            1529,
+            1528,
             1543,
             1529,
             1514,
@@ -595,7 +595,7 @@
             1508,
             1506,
             1501,
-            1496,
+            1497,
             1486,
             1497,
             1486,
@@ -610,7 +610,7 @@
             1542,
             1526,
             1539,
-            1556,
+            1557,
             1546,
             1529
           ]
@@ -680,7 +680,7 @@
             1546,
             1556,
             1566,
-            1577,
+            1576,
             1564,
             1546,
             1527,
@@ -690,8 +690,8 @@
             1521,
             1536,
             1518,
-            1535,
-            1553,
+            1534,
+            1552,
             1566,
             1549,
             1532,
@@ -771,7 +771,7 @@
             1562,
             1579,
             1592,
-            1579,
+            1578,
             1562,
             1543,
             1557,
@@ -808,7 +808,7 @@
             1500,
             1498,
             1496,
-            1494,
+            1495,
             1496,
             1495,
             1479,
@@ -906,7 +906,7 @@
             1509,
             1514,
             1519,
-            1524,
+            1523,
             1519,
             1505,
             1517,
@@ -1066,7 +1066,7 @@
             1515,
             1526,
             1537,
-            1527,
+            1526,
             1508,
             1522,
             1505
@@ -1082,7 +1082,7 @@
             1512,
             1524,
             1511,
-            1523,
+            1522,
             1511,
             1524,
             1507,
@@ -2080,7 +2080,7 @@
         },
         {
           "name": "Kooker Go Crazy",
-          "current_rating": 1488,
+          "current_rating": 1489,
           "fights": 5,
           "tier": "C",
           "rating_history": [
@@ -2089,7 +2089,7 @@
             1500,
             1498,
             1493,
-            1488
+            1489
           ]
         },
         {
@@ -2242,13 +2242,13 @@
             1512,
             1507,
             1518,
-            1529,
+            1528,
             1540,
             1530,
             1542,
             1554,
             1564,
-            1551,
+            1550,
             1537,
             1520,
             1503,
@@ -2268,7 +2268,7 @@
           "rating_history": [
             1500,
             1516,
-            1533,
+            1532,
             1548,
             1535,
             1520,
@@ -2363,7 +2363,7 @@
           "tier": "D",
           "rating_history": [
             1500,
-            1485,
+            1484,
             1470
           ]
         },
@@ -2424,7 +2424,7 @@
             1501,
             1512,
             1502,
-            1513,
+            1512,
             1502,
             1519,
             1506,
@@ -2596,11 +2596,11 @@
             1478,
             1462,
             1479,
-            1497,
+            1498,
             1484,
             1469,
             1488,
-            1473,
+            1474,
             1458
           ]
         },
@@ -2631,7 +2631,7 @@
             1485,
             1496,
             1485,
-            1472,
+            1473,
             1461,
             1448,
             1466,
@@ -2649,7 +2649,7 @@
             1496,
             1484,
             1472,
-            1459,
+            1460,
             1443
           ]
         },
@@ -2681,7 +2681,7 @@
           "rating_history": [
             1500,
             1489,
-            1477,
+            1478,
             1490,
             1504,
             1492,
@@ -6462,7 +6462,7 @@
           "player_a_rating_before": 1502,
           "player_a_rating_after": 1500,
           "player_b_rating_before": 1505,
-          "player_b_rating_after": 1507
+          "player_b_rating_after": 1506
         },
         {
           "event": "cubeboticscombat150g",
@@ -6550,7 +6550,7 @@
           "player_a": "Barrel Roll",
           "player_b": "Titan",
           "player_a_rating_before": 1498,
-          "player_a_rating_after": 1496,
+          "player_a_rating_after": 1497,
           "player_b_rating_before": 1516,
           "player_b_rating_after": 1518
         },
@@ -6569,7 +6569,7 @@
           "timestamp": "2025-01-05T22:36:24",
           "player_a": "Dino Nuggies",
           "player_b": "Pineapple Surprise",
-          "player_a_rating_before": 1507,
+          "player_a_rating_before": 1506,
           "player_a_rating_after": 1508,
           "player_b_rating_before": 1507,
           "player_b_rating_after": 1505
@@ -6612,7 +6612,7 @@
           "player_a_rating_before": 1505,
           "player_a_rating_after": 1507,
           "player_b_rating_before": 1506,
-          "player_b_rating_after": 1504
+          "player_b_rating_after": 1505
         },
         {
           "event": "cubeboticscombat150g",
@@ -6780,8 +6780,8 @@
           "player_a": "Mirage",
           "player_b": "Meteor",
           "player_a_rating_before": 1534,
-          "player_a_rating_after": 1539,
-          "player_b_rating_before": 1504,
+          "player_a_rating_after": 1538,
+          "player_b_rating_before": 1505,
           "player_b_rating_after": 1500
         },
         {
@@ -6792,7 +6792,7 @@
           "player_a_rating_before": 1500,
           "player_a_rating_after": 1505,
           "player_b_rating_before": 1498,
-          "player_b_rating_after": 1493
+          "player_b_rating_after": 1494
         },
         {
           "event": "LAMF25Fairy",
@@ -6829,7 +6829,7 @@
           "timestamp": "2025-04-12T12:54:15",
           "player_a": "Kooker Go Crazy",
           "player_b": "Haladie",
-          "player_a_rating_before": 1493,
+          "player_a_rating_before": 1494,
           "player_a_rating_after": 1489,
           "player_b_rating_before": 1514,
           "player_b_rating_after": 1518
@@ -6861,7 +6861,7 @@
           "player_b": "Mirage",
           "player_a_rating_before": 1512,
           "player_a_rating_after": 1517,
-          "player_b_rating_before": 1539,
+          "player_b_rating_before": 1538,
           "player_b_rating_after": 1533
         },
         {
@@ -7200,7 +7200,7 @@
           "player_a": "Baby Aggression",
           "player_b": "Pineapple Surprise",
           "player_a_rating_before": 1501,
-          "player_a_rating_after": 1512,
+          "player_a_rating_after": 1511,
           "player_b_rating_before": 1497,
           "player_b_rating_after": 1487
         },
@@ -7232,7 +7232,7 @@
           "player_a_rating_before": 1548,
           "player_a_rating_after": 1536,
           "player_b_rating_before": 1529,
-          "player_b_rating_after": 1541
+          "player_b_rating_after": 1540
         },
         {
           "event": "MFOC150g2025",
@@ -7251,15 +7251,15 @@
           "player_b": "Baby Aggression",
           "player_a_rating_before": 1515,
           "player_a_rating_after": 1504,
-          "player_b_rating_before": 1512,
-          "player_b_rating_after": 1523
+          "player_b_rating_before": 1511,
+          "player_b_rating_after": 1522
         },
         {
           "event": "MFOC150g2025",
           "timestamp": "2025-09-13T20:10:50",
           "player_a": "Dino Nuggies",
           "player_b": "Haladie",
-          "player_a_rating_before": 1541,
+          "player_a_rating_before": 1540,
           "player_a_rating_after": 1530,
           "player_b_rating_before": 1567,
           "player_b_rating_after": 1577
@@ -7281,7 +7281,7 @@
           "player_b": "Baby Aggression",
           "player_a_rating_before": 1536,
           "player_a_rating_after": 1547,
-          "player_b_rating_before": 1523,
+          "player_b_rating_before": 1522,
           "player_b_rating_after": 1512
         },
         {
@@ -7290,7 +7290,7 @@
           "player_a": "Mirage",
           "player_b": "Meteor",
           "player_a_rating_before": 1547,
-          "player_a_rating_after": 1558,
+          "player_a_rating_after": 1557,
           "player_b_rating_before": 1538,
           "player_b_rating_after": 1527
         },
@@ -7301,7 +7301,7 @@
           "player_b": "Mirage",
           "player_a_rating_before": 1530,
           "player_a_rating_after": 1542,
-          "player_b_rating_before": 1558,
+          "player_b_rating_before": 1557,
           "player_b_rating_after": 1546
         },
         {
@@ -7460,7 +7460,7 @@
           "player_a": "Briklit",
           "player_b": "Midrange",
           "player_a_rating_before": 1512,
-          "player_a_rating_after": 1525,
+          "player_a_rating_after": 1524,
           "player_b_rating_before": 1512,
           "player_b_rating_after": 1499
         },
@@ -7510,7 +7510,7 @@
           "player_a": "Ditto",
           "player_b": "Torpedo",
           "player_a_rating_before": 1538,
-          "player_a_rating_after": 1549,
+          "player_a_rating_after": 1548,
           "player_b_rating_before": 1482,
           "player_b_rating_after": 1472
         },
@@ -7540,7 +7540,7 @@
           "player_a": "Cyborg",
           "player_b": "Rolling Pin",
           "player_a_rating_before": 1518,
-          "player_a_rating_after": 1530,
+          "player_a_rating_after": 1529,
           "player_b_rating_before": 1504,
           "player_b_rating_after": 1492
         },
@@ -7551,7 +7551,7 @@
           "player_b": "Briklit",
           "player_a_rating_before": 1565,
           "player_a_rating_after": 1551,
-          "player_b_rating_before": 1525,
+          "player_b_rating_before": 1524,
           "player_b_rating_after": 1538
         },
         {
@@ -7591,7 +7591,7 @@
           "player_b": "Ditto",
           "player_a_rating_before": 1501,
           "player_a_rating_after": 1490,
-          "player_b_rating_before": 1549,
+          "player_b_rating_before": 1548,
           "player_b_rating_after": 1559
         },
         {
@@ -7612,7 +7612,7 @@
           "player_a_rating_before": 1511,
           "player_a_rating_after": 1523,
           "player_b_rating_before": 1496,
-          "player_b_rating_after": 1484
+          "player_b_rating_after": 1485
         },
         {
           "event": "2spooky150g",
@@ -7622,7 +7622,7 @@
           "player_a_rating_before": 1502,
           "player_a_rating_after": 1492,
           "player_b_rating_before": 1559,
-          "player_b_rating_after": 1570
+          "player_b_rating_after": 1569
         },
         {
           "event": "2spooky150g",
@@ -7651,8 +7651,8 @@
           "player_b": "Cyborg",
           "player_a_rating_before": 1567,
           "player_a_rating_after": 1578,
-          "player_b_rating_before": 1530,
-          "player_b_rating_after": 1519
+          "player_b_rating_before": 1529,
+          "player_b_rating_after": 1518
         },
         {
           "event": "2spooky150g",
@@ -7671,7 +7671,7 @@
           "player_b": "Ditto",
           "player_a_rating_before": 1527,
           "player_a_rating_after": 1516,
-          "player_b_rating_before": 1570,
+          "player_b_rating_before": 1569,
           "player_b_rating_after": 1580
         },
         {
@@ -7689,7 +7689,7 @@
           "timestamp": "2025-10-13T05:58:06",
           "player_a": "Cyborg",
           "player_b": "‘merica",
-          "player_a_rating_before": 1519,
+          "player_a_rating_before": 1518,
           "player_a_rating_after": 1532,
           "player_b_rating_before": 1549,
           "player_b_rating_after": 1536
@@ -7780,7 +7780,7 @@
           "player_a": "Ditto",
           "player_b": "Dark Knight",
           "player_a_rating_before": 1587,
-          "player_a_rating_after": 1599,
+          "player_a_rating_after": 1598,
           "player_b_rating_before": 1490,
           "player_b_rating_after": 1478
         },
@@ -7929,7 +7929,7 @@
           "timestamp": "2026-02-08T04:11:37",
           "player_a": "Ditto",
           "player_b": "Cruncher",
-          "player_a_rating_before": 1599,
+          "player_a_rating_before": 1598,
           "player_a_rating_after": 1611,
           "player_b_rating_before": 1519,
           "player_b_rating_after": 1507
@@ -7942,7 +7942,7 @@
           "player_a_rating_before": 1500,
           "player_a_rating_after": 1482,
           "player_b_rating_before": 1448,
-          "player_b_rating_after": 1466
+          "player_b_rating_after": 1467
         },
         {
           "event": "CATC150gram",
@@ -7970,7 +7970,7 @@
           "player_a": "Mirage",
           "player_b": "Night Furey",
           "player_a_rating_before": 1579,
-          "player_a_rating_after": 1593,
+          "player_a_rating_after": 1592,
           "player_b_rating_before": 1521,
           "player_b_rating_after": 1508
         },
@@ -7981,7 +7981,7 @@
           "player_b": "Mr. Triangle",
           "player_a_rating_before": 1487,
           "player_a_rating_after": 1502,
-          "player_b_rating_before": 1466,
+          "player_b_rating_before": 1467,
           "player_b_rating_after": 1451
         },
         {
@@ -8049,7 +8049,7 @@
           "timestamp": "2026-02-08T05:40:45",
           "player_a": "Mirage",
           "player_b": "Splinter",
-          "player_a_rating_before": 1593,
+          "player_a_rating_before": 1592,
           "player_a_rating_after": 1574,
           "player_b_rating_before": 1538,
           "player_b_rating_after": 1557
@@ -8122,7 +8122,7 @@
           "player_a_rating_before": 1605,
           "player_a_rating_after": 1621,
           "player_b_rating_before": 1603,
-          "player_b_rating_after": 1588
+          "player_b_rating_after": 1587
         },
         {
           "event": "CATC150gram",
@@ -8249,7 +8249,7 @@
           "timestamp": "2026-03-21T17:23:22",
           "player_a": "Mirage",
           "player_b": "Pineapple Surprise",
-          "player_a_rating_before": 1588,
+          "player_a_rating_before": 1587,
           "player_a_rating_after": 1600,
           "player_b_rating_before": 1502,
           "player_b_rating_after": 1490
@@ -8440,7 +8440,7 @@
           "player_a": "Dino Nuggies",
           "player_b": "Terrorshark",
           "player_a_rating_before": 1503,
-          "player_a_rating_after": 1488,
+          "player_a_rating_after": 1487,
           "player_b_rating_before": 1518,
           "player_b_rating_after": 1533
         },
@@ -8462,7 +8462,7 @@
           "player_a_rating_before": 1517,
           "player_a_rating_after": 1533,
           "player_b_rating_before": 1527,
-          "player_b_rating_after": 1510
+          "player_b_rating_after": 1511
         },
         {
           "event": "MMM26Fairy",
@@ -8530,7 +8530,7 @@
           "player_a": "Mirage",
           "player_b": "Ditto",
           "player_a_rating_before": 1643,
-          "player_a_rating_after": 1659,
+          "player_a_rating_after": 1658,
           "player_b_rating_before": 1637,
           "player_b_rating_after": 1621
         },
@@ -8639,17 +8639,17 @@
           "timestamp": "2026-04-26T07:46:58",
           "player_a": "Cruncher",
           "player_b": "Hildon",
-          "player_a_rating_before": 1510,
+          "player_a_rating_before": 1511,
           "player_a_rating_after": 1494,
           "player_b_rating_before": 1491,
-          "player_b_rating_after": 1507
+          "player_b_rating_after": 1508
         },
         {
           "event": "catc150g",
           "timestamp": "2026-04-26T08:00:11",
           "player_a": "Dino Nuggies",
           "player_b": "Mizer",
-          "player_a_rating_before": 1488,
+          "player_a_rating_before": 1487,
           "player_a_rating_after": 1472,
           "player_b_rating_before": 1488,
           "player_b_rating_after": 1504
@@ -8689,7 +8689,7 @@
           "timestamp": "2026-04-26T08:33:20",
           "player_a": "Mirage",
           "player_b": "Golden Wind",
-          "player_a_rating_before": 1659,
+          "player_a_rating_before": 1658,
           "player_a_rating_after": 1636,
           "player_b_rating_before": 1516,
           "player_b_rating_after": 1538
@@ -8750,7 +8750,7 @@
           "player_a": "Briklit",
           "player_b": "Terrorshark",
           "player_a_rating_before": 1576,
-          "player_a_rating_after": 1560,
+          "player_a_rating_after": 1559,
           "player_b_rating_before": 1563,
           "player_b_rating_after": 1579
         },
@@ -8771,8 +8771,8 @@
           "player_b": "Hildon",
           "player_a_rating_before": 1486,
           "player_a_rating_after": 1471,
-          "player_b_rating_before": 1507,
-          "player_b_rating_after": 1522
+          "player_b_rating_before": 1508,
+          "player_b_rating_after": 1523
         },
         {
           "event": "catc150g",
@@ -8829,7 +8829,7 @@
           "timestamp": "2026-04-26T11:29:15",
           "player_a": "Briklit",
           "player_b": "Pineapple Surprise",
-          "player_a_rating_before": 1560,
+          "player_a_rating_before": 1559,
           "player_a_rating_after": 1540,
           "player_b_rating_before": 1492,
           "player_b_rating_after": 1511
@@ -8920,8 +8920,8 @@
           "player_a": "Ditto",
           "player_b": "Hildon",
           "player_a_rating_before": 1632,
-          "player_a_rating_after": 1644,
-          "player_b_rating_before": 1522,
+          "player_a_rating_after": 1643,
+          "player_b_rating_before": 1523,
           "player_b_rating_after": 1511
         },
         {
@@ -8999,7 +8999,7 @@
           "timestamp": "2026-04-27T07:02:24",
           "player_a": "Ditto",
           "player_b": "Terrorshark",
-          "player_a_rating_before": 1644,
+          "player_a_rating_before": 1643,
           "player_a_rating_after": 1657,
           "player_b_rating_before": 1593,
           "player_b_rating_after": 1579
@@ -9340,7 +9340,7 @@
           "player_a": "‘merica",
           "player_b": "Grape Juice",
           "player_a_rating_before": 1558,
-          "player_a_rating_after": 1572,
+          "player_a_rating_after": 1571,
           "player_b_rating_before": 1500,
           "player_b_rating_after": 1487
         },
@@ -9399,7 +9399,7 @@
           "timestamp": "2026-10-17T20:11:06",
           "player_a": "‘merica",
           "player_b": "Hildon",
-          "player_a_rating_before": 1572,
+          "player_a_rating_before": 1571,
           "player_a_rating_after": 1588,
           "player_b_rating_before": 1583,
           "player_b_rating_after": 1566
@@ -9502,14 +9502,14 @@
           "player_a_rating_before": 1499,
           "player_a_rating_after": 1485,
           "player_b_rating_before": 1553,
-          "player_b_rating_after": 1567
+          "player_b_rating_after": 1566
         },
         {
           "event": "scaryfairy",
           "timestamp": "2026-10-17T23:26:03",
           "player_a": "Haladie",
           "player_b": "Torpedo",
-          "player_a_rating_before": 1567,
+          "player_a_rating_before": 1566,
           "player_a_rating_after": 1549,
           "player_b_rating_before": 1540,
           "player_b_rating_after": 1557
@@ -9520,7 +9520,7 @@
           "player_a": "Balaluga",
           "player_b": "MICRO",
           "player_a_rating_before": 1470,
-          "player_a_rating_after": 1485,
+          "player_a_rating_after": 1484,
           "player_b_rating_before": 1442,
           "player_b_rating_after": 1427
         },
@@ -9571,7 +9571,7 @@
           "player_b": "Balaluga",
           "player_a_rating_before": 1690,
           "player_a_rating_after": 1697,
-          "player_b_rating_before": 1485,
+          "player_b_rating_before": 1484,
           "player_b_rating_after": 1477
         },
         {
@@ -9612,7 +9612,7 @@
           "player_a_rating_before": 1511,
           "player_a_rating_after": 1526,
           "player_b_rating_before": 1500,
-          "player_b_rating_after": 1485
+          "player_b_rating_after": 1484
         },
         {
           "event": "hive26-fairy",
@@ -9630,7 +9630,7 @@
           "player_a": "Haladie",
           "player_b": "Titan",
           "player_a_rating_before": 1549,
-          "player_a_rating_after": 1533,
+          "player_a_rating_after": 1532,
           "player_b_rating_before": 1533,
           "player_b_rating_after": 1549
         },
@@ -9651,7 +9651,7 @@
           "player_b": "Dozer",
           "player_a_rating_before": 1427,
           "player_a_rating_after": 1445,
-          "player_b_rating_before": 1485,
+          "player_b_rating_before": 1484,
           "player_b_rating_after": 1466
         },
         {
@@ -9711,7 +9711,7 @@
           "player_b": "Haladie",
           "player_a_rating_before": 1445,
           "player_a_rating_after": 1433,
-          "player_b_rating_before": 1533,
+          "player_b_rating_before": 1532,
           "player_b_rating_after": 1545
         },
         {
@@ -9720,7 +9720,7 @@
           "player_a": "Flippy-Kadoo",
           "player_b": "Grape Juice",
           "player_a_rating_before": 1498,
-          "player_a_rating_after": 1481,
+          "player_a_rating_after": 1480,
           "player_b_rating_before": 1475,
           "player_b_rating_after": 1492
         },
@@ -9905,7 +9905,7 @@
     },
     "1lb": {
       "metadata": {
-        "generated_at": "2026-12-28T08:54:49.635887",
+        "generated_at": "2026-12-29T10:04:33.555251",
         "generator": "SCAR_ELO Calculator",
         "version": "1.0",
         "elo_parameters": {
@@ -10016,16 +10016,16 @@
             1499,
             1510,
             1520,
-            1531,
+            1530,
             1541,
             1530,
             1544,
             1559,
-            1575,
+            1574,
             1590,
             1574,
             1587,
-            1600,
+            1599,
             1612,
             1626,
             1605,
@@ -10038,7 +10038,7 @@
             1621,
             1633,
             1645,
-            1627,
+            1626,
             1637,
             1648,
             1630,
@@ -10097,16 +10097,16 @@
             1564,
             1574,
             1563,
-            1577,
-            1559,
-            1573,
+            1576,
+            1558,
+            1572,
             1587,
             1568,
             1550,
-            1563,
-            1577,
+            1562,
+            1576,
             1590,
-            1577,
+            1576,
             1590,
             1603,
             1585,
@@ -10183,7 +10183,7 @@
         },
         {
           "name": "Blueberry Tango",
-          "current_rating": 1567,
+          "current_rating": 1566,
           "fights": 6,
           "tier": "S",
           "rating_history": [
@@ -10193,7 +10193,7 @@
             1532,
             1543,
             1555,
-            1567
+            1566
           ]
         },
         {
@@ -10238,7 +10238,7 @@
         },
         {
           "name": "Night Force",
-          "current_rating": 1548,
+          "current_rating": 1549,
           "fights": 61,
           "tier": "A",
           "rating_history": [
@@ -10292,9 +10292,9 @@
             1533,
             1535,
             1536,
-            1527,
+            1528,
             1519,
-            1529,
+            1530,
             1540,
             1529,
             1518,
@@ -10303,7 +10303,7 @@
             1532,
             1548,
             1562,
-            1548
+            1549
           ]
         },
         {
@@ -10364,7 +10364,7 @@
             1530,
             1548,
             1564,
-            1549,
+            1548,
             1533
           ]
         },
@@ -10380,7 +10380,7 @@
             1507,
             1515,
             1523,
-            1531,
+            1530,
             1538,
             1530
           ]
@@ -10430,17 +10430,17 @@
           "tier": "B",
           "rating_history": [
             1500,
-            1488,
+            1489,
             1478,
             1495,
             1511,
             1528,
             1515,
             1501,
-            1516,
+            1517,
             1501,
             1516,
-            1502,
+            1503,
             1518,
             1534,
             1519,
@@ -10483,17 +10483,17 @@
             1493,
             1491,
             1503,
-            1493,
+            1494,
             1505,
             1517,
             1528,
-            1518,
+            1517,
             1533,
             1517,
             1533,
             1549,
             1532,
-            1548,
+            1547,
             1531,
             1519
           ]
@@ -10594,11 +10594,11 @@
             1505,
             1507,
             1508,
-            1507,
+            1506,
             1508,
             1506,
             1514,
-            1522,
+            1521,
             1514,
             1521,
             1514
@@ -10606,7 +10606,7 @@
         },
         {
           "name": "WITCHFULLY WITCHFULL!!",
-          "current_rating": 1514,
+          "current_rating": 1513,
           "fights": 5,
           "tier": "C",
           "rating_history": [
@@ -10615,7 +10615,7 @@
             1500,
             1515,
             1530,
-            1514
+            1513
           ]
         },
         {
@@ -10749,7 +10749,7 @@
             1503,
             1505,
             1507,
-            1509,
+            1508,
             1510
           ]
         },
@@ -12071,6 +12071,18 @@
           ]
         },
         {
+          "name": "Squeak!",
+          "current_rating": 1489,
+          "fights": 3,
+          "tier": "C",
+          "rating_history": [
+            1500,
+            1489,
+            1499,
+            1489
+          ]
+        },
+        {
           "name": "Death Punch",
           "current_rating": 1489,
           "fights": 13,
@@ -12089,18 +12101,6 @@
             1490,
             1489,
             1490,
-            1489
-          ]
-        },
-        {
-          "name": "Squeak!",
-          "current_rating": 1489,
-          "fights": 3,
-          "tier": "C",
-          "rating_history": [
-            1500,
-            1489,
-            1499,
             1489
           ]
         },
@@ -12188,7 +12188,7 @@
             1493,
             1485,
             1496,
-            1508,
+            1507,
             1497,
             1487
           ]
@@ -16692,7 +16692,7 @@
           "player_a_rating_before": 1504,
           "player_a_rating_after": 1502,
           "player_b_rating_before": 1514,
-          "player_b_rating_after": 1516
+          "player_b_rating_after": 1515
         },
         {
           "event": "cubeboticscombat1lb",
@@ -16701,7 +16701,7 @@
           "player_b": "Saurian",
           "player_a_rating_before": 1509,
           "player_a_rating_after": 1511,
-          "player_b_rating_before": 1516,
+          "player_b_rating_before": 1515,
           "player_b_rating_after": 1514
         },
         {
@@ -16760,7 +16760,7 @@
           "player_a": "Counter-Punch",
           "player_b": "The Baja Blaster",
           "player_a_rating_before": 1507,
-          "player_a_rating_after": 1515,
+          "player_a_rating_after": 1514,
           "player_b_rating_before": 1498,
           "player_b_rating_after": 1491
         },
@@ -16829,7 +16829,7 @@
           "timestamp": "2025-07-08T22:45:23",
           "player_a": "Counter-Punch",
           "player_b": "GIANT HORSE CONCH",
-          "player_a_rating_before": 1515,
+          "player_a_rating_before": 1514,
           "player_a_rating_after": 1522,
           "player_b_rating_before": 1508,
           "player_b_rating_after": 1500
@@ -17000,9 +17000,9 @@
           "player_a": "Tiramisu",
           "player_b": "Eepy",
           "player_a_rating_before": 1540,
-          "player_a_rating_after": 1548,
+          "player_a_rating_after": 1547,
           "player_b_rating_before": 1538,
-          "player_b_rating_after": 1531
+          "player_b_rating_after": 1530
         },
         {
           "event": "MFOC1lb2025",
@@ -17042,7 +17042,7 @@
           "player_a_rating_before": 1500,
           "player_a_rating_after": 1511,
           "player_b_rating_before": 1499,
-          "player_b_rating_after": 1488
+          "player_b_rating_after": 1489
         },
         {
           "event": "MFOC1lb2025",
@@ -17050,7 +17050,7 @@
           "player_a": "No Name",
           "player_b": "Leftover Concoction",
           "player_a_rating_before": 1511,
-          "player_a_rating_after": 1499,
+          "player_a_rating_after": 1500,
           "player_b_rating_before": 1497,
           "player_b_rating_after": 1508
         },
@@ -17099,7 +17099,7 @@
           "timestamp": "2025-09-13T19:59:55",
           "player_a": "Tiramisu",
           "player_b": "Claw Dragon",
-          "player_a_rating_before": 1548,
+          "player_a_rating_before": 1547,
           "player_a_rating_after": 1557,
           "player_b_rating_before": 1511,
           "player_b_rating_after": 1501
@@ -17181,7 +17181,7 @@
           "player_b": "Im-Purr-Vious",
           "player_a_rating_before": 1498,
           "player_a_rating_after": 1487,
-          "player_b_rating_before": 1488,
+          "player_b_rating_before": 1489,
           "player_b_rating_after": 1500
         },
         {
@@ -17201,7 +17201,7 @@
           "player_b": "No Name",
           "player_a_rating_before": 1491,
           "player_a_rating_after": 1481,
-          "player_b_rating_before": 1499,
+          "player_b_rating_before": 1500,
           "player_b_rating_after": 1510
         },
         {
@@ -17210,7 +17210,7 @@
           "player_a": "Tiramisu",
           "player_b": "Subdivision",
           "player_a_rating_before": 1557,
-          "player_a_rating_after": 1567,
+          "player_a_rating_after": 1566,
           "player_b_rating_before": 1503,
           "player_b_rating_after": 1494
         },
@@ -17242,7 +17242,7 @@
           "player_a_rating_before": 1522,
           "player_a_rating_after": 1532,
           "player_b_rating_before": 1508,
-          "player_b_rating_after": 1498
+          "player_b_rating_after": 1497
         },
         {
           "event": "MFOC1lb2025",
@@ -17262,7 +17262,7 @@
           "player_a_rating_before": 1530,
           "player_a_rating_after": 1519,
           "player_b_rating_before": 1517,
-          "player_b_rating_after": 1529
+          "player_b_rating_after": 1528
         },
         {
           "event": "MFOC1lb2025",
@@ -17309,8 +17309,8 @@
           "timestamp": "2025-09-13T21:25:51",
           "player_a": "Tiramisu",
           "player_b": "Not Alive Yet",
-          "player_a_rating_before": 1567,
-          "player_a_rating_after": 1577,
+          "player_a_rating_before": 1566,
+          "player_a_rating_after": 1576,
           "player_b_rating_before": 1533,
           "player_b_rating_after": 1523
         },
@@ -17319,7 +17319,7 @@
           "timestamp": "2025-09-13T21:28:47",
           "player_a": "Sabre",
           "player_b": "No Name",
-          "player_a_rating_before": 1498,
+          "player_a_rating_before": 1497,
           "player_a_rating_after": 1487,
           "player_b_rating_before": 1521,
           "player_b_rating_after": 1531
@@ -17349,8 +17349,8 @@
           "timestamp": "2025-09-13T21:40:20",
           "player_a": "Tiramisu",
           "player_b": "Blueberry Tango",
-          "player_a_rating_before": 1577,
-          "player_a_rating_after": 1565,
+          "player_a_rating_before": 1576,
+          "player_a_rating_after": 1564,
           "player_b_rating_before": 1543,
           "player_b_rating_after": 1555
         },
@@ -17359,7 +17359,7 @@
           "timestamp": "2025-09-13T21:43:05",
           "player_a": "Sonic 2",
           "player_b": "Subdivision",
-          "player_a_rating_before": 1529,
+          "player_a_rating_before": 1528,
           "player_a_rating_after": 1517,
           "player_b_rating_before": 1506,
           "player_b_rating_after": 1517
@@ -17402,16 +17402,16 @@
           "player_a_rating_before": 1529,
           "player_a_rating_after": 1518,
           "player_b_rating_before": 1535,
-          "player_b_rating_after": 1546
+          "player_b_rating_after": 1545
         },
         {
           "event": "MFOC1lb2025",
           "timestamp": "2025-09-13T22:07:48",
           "player_a": "Tiramisu",
           "player_b": "Not Alive Yet",
-          "player_a_rating_before": 1565,
+          "player_a_rating_before": 1564,
           "player_a_rating_after": 1575,
-          "player_b_rating_before": 1546,
+          "player_b_rating_before": 1545,
           "player_b_rating_after": 1535
         },
         {
@@ -17610,7 +17610,7 @@
           "player_a": "No Name",
           "player_b": "Toothless",
           "player_a_rating_before": 1544,
-          "player_a_rating_after": 1560,
+          "player_a_rating_after": 1559,
           "player_b_rating_before": 1525,
           "player_b_rating_after": 1510
         },
@@ -17689,10 +17689,10 @@
           "timestamp": "2026-02-08T06:54:58",
           "player_a": "Totality",
           "player_b": "Captain Crunch",
-          "player_a_rating_before": 1502,
+          "player_a_rating_before": 1503,
           "player_a_rating_after": 1518,
           "player_b_rating_before": 1484,
-          "player_b_rating_after": 1468
+          "player_b_rating_after": 1469
         },
         {
           "event": "CatC25lbFC",
@@ -17709,7 +17709,7 @@
           "timestamp": "2026-02-08T06:57:04",
           "player_a": "No Name",
           "player_b": "Fission",
-          "player_a_rating_before": 1560,
+          "player_a_rating_before": 1559,
           "player_a_rating_after": 1575,
           "player_b_rating_before": 1550,
           "player_b_rating_after": 1534
@@ -17860,7 +17860,7 @@
           "player_a": "Sonic 2",
           "player_b": "Pinwheel Panic",
           "player_a_rating_before": 1501,
-          "player_a_rating_after": 1485,
+          "player_a_rating_after": 1484,
           "player_b_rating_before": 1495,
           "player_b_rating_after": 1511
         },
@@ -17900,7 +17900,7 @@
           "player_a": "Night Force",
           "player_b": "Slice Slice Baby!",
           "player_a_rating_before": 1518,
-          "player_a_rating_after": 1532,
+          "player_a_rating_after": 1533,
           "player_b_rating_before": 1485,
           "player_b_rating_after": 1470
         },
@@ -17919,7 +17919,7 @@
           "timestamp": "2026-03-21T19:46:43",
           "player_a": "Sonic 2",
           "player_b": "The Last Ronin",
-          "player_a_rating_before": 1485,
+          "player_a_rating_before": 1484,
           "player_a_rating_after": 1500,
           "player_b_rating_before": 1481,
           "player_b_rating_after": 1466
@@ -17939,7 +17939,7 @@
           "timestamp": "2026-03-21T20:58:18",
           "player_a": "Night Force",
           "player_b": "Pinwheel Panic",
-          "player_a_rating_before": 1532,
+          "player_a_rating_before": 1533,
           "player_a_rating_after": 1516,
           "player_b_rating_before": 1511,
           "player_b_rating_after": 1528
@@ -18542,7 +18542,7 @@
           "player_a_rating_before": 1551,
           "player_a_rating_after": 1567,
           "player_b_rating_before": 1535,
-          "player_b_rating_after": 1519
+          "player_b_rating_after": 1520
         },
         {
           "event": "DUTS26ANT",
@@ -18589,7 +18589,7 @@
           "timestamp": "2026-08-16T03:28:46",
           "player_a": "Pinwheel Panic",
           "player_b": "Slice Slice Baby",
-          "player_a_rating_before": 1519,
+          "player_a_rating_before": 1520,
           "player_a_rating_after": 1536,
           "player_b_rating_before": 1529,
           "player_b_rating_after": 1512
@@ -18692,7 +18692,7 @@
           "player_a_rating_before": 1560,
           "player_a_rating_after": 1579,
           "player_b_rating_before": 1618,
-          "player_b_rating_after": 1600
+          "player_b_rating_after": 1599
         },
         {
           "event": "DUTS26ANT",
@@ -19055,7 +19055,7 @@
     },
     "plant": {
       "metadata": {
-        "generated_at": "2026-12-28T08:55:13.768998",
+        "generated_at": "2026-12-29T10:04:57.686915",
         "generator": "SCAR_ELO Calculator",
         "version": "1.0",
         "elo_parameters": {
@@ -19108,33 +19108,33 @@
             1516,
             1521,
             1526,
-            1522,
+            1521,
             1516,
             1521,
             1527,
             1532,
             1538,
             1543,
-            1550,
-            1555,
+            1549,
+            1554,
             1560,
             1565,
             1571,
-            1580,
-            1589,
+            1579,
+            1588,
             1576,
             1586,
-            1596,
+            1595,
             1605,
             1594,
             1606,
             1618,
-            1635,
+            1634,
             1647,
-            1628,
+            1627,
             1638,
             1655,
-            1668,
+            1667,
             1678,
             1691
           ]
@@ -19165,36 +19165,36 @@
             1524,
             1529,
             1534,
-            1539,
+            1538,
             1544,
             1549,
-            1555,
-            1560,
+            1554,
+            1559,
             1565,
             1570,
             1564,
-            1573,
-            1582,
+            1572,
+            1581,
             1592,
             1602,
             1613,
-            1625,
-            1636,
+            1624,
+            1635,
             1648,
-            1629,
-            1643,
+            1628,
+            1642,
             1656,
-            1665,
+            1664,
             1674,
-            1687,
+            1686,
             1668,
-            1682,
+            1681,
             1664,
             1674,
             1651,
             1662,
-            1673,
-            1686,
+            1672,
+            1685,
             1698,
             1675
           ]
@@ -19267,16 +19267,16 @@
             1574,
             1585,
             1596,
-            1584,
+            1583,
             1596,
-            1609,
+            1608,
             1622,
             1606,
-            1589,
-            1601,
+            1588,
+            1600,
             1615,
             1633,
-            1652,
+            1651,
             1669
           ]
         },
@@ -19294,7 +19294,7 @@
             1505,
             1506,
             1505,
-            1510,
+            1509,
             1505,
             1500,
             1506,
@@ -19326,11 +19326,11 @@
             1596,
             1615,
             1601,
-            1614,
+            1613,
             1625,
             1609,
             1596,
-            1608,
+            1607,
             1619,
             1631,
             1645,
@@ -19345,7 +19345,7 @@
         },
         {
           "name": "Danger Zone",
-          "current_rating": 1642,
+          "current_rating": 1641,
           "fights": 42,
           "tier": "S",
           "rating_history": [
@@ -19360,7 +19360,7 @@
             1493,
             1498,
             1503,
-            1499,
+            1498,
             1504,
             1499,
             1511,
@@ -19373,7 +19373,7 @@
             1524,
             1536,
             1547,
-            1559,
+            1558,
             1570,
             1581,
             1594,
@@ -19381,17 +19381,17 @@
             1619,
             1632,
             1647,
-            1661,
+            1660,
             1638,
             1647,
             1658,
             1667,
             1645,
-            1656,
+            1655,
             1665,
             1647,
-            1661,
-            1642
+            1660,
+            1641
           ]
         },
         {
@@ -19447,9 +19447,9 @@
             1498,
             1500,
             1502,
-            1504,
+            1503,
             1502,
-            1504,
+            1503,
             1502,
             1506,
             1511,
@@ -19463,7 +19463,7 @@
             1528,
             1517,
             1530,
-            1519,
+            1518,
             1534,
             1550,
             1536,
@@ -19477,7 +19477,7 @@
             1566,
             1579,
             1563,
-            1577,
+            1576,
             1590,
             1576,
             1590,
@@ -19708,7 +19708,7 @@
             1569,
             1584,
             1570,
-            1557,
+            1556,
             1569,
             1584,
             1571,
@@ -19796,7 +19796,7 @@
             1503,
             1519,
             1505,
-            1520,
+            1519,
             1533,
             1553,
             1569,
@@ -20008,7 +20008,7 @@
             1510,
             1495,
             1480,
-            1465,
+            1464,
             1482,
             1499,
             1516,
@@ -20027,7 +20027,7 @@
             1487,
             1500,
             1512,
-            1525,
+            1524,
             1512
           ]
         },
@@ -20203,26 +20203,6 @@
           ]
         },
         {
-          "name": "Cursed Sunflower",
-          "current_rating": 1504,
-          "fights": 11,
-          "tier": "C",
-          "rating_history": [
-            1500,
-            1501,
-            1503,
-            1501,
-            1503,
-            1501,
-            1503,
-            1504,
-            1503,
-            1504,
-            1506,
-            1504
-          ]
-        },
-        {
           "name": "Fanta",
           "current_rating": 1504,
           "fights": 11,
@@ -20239,6 +20219,26 @@
             1483,
             1499,
             1516,
+            1504
+          ]
+        },
+        {
+          "name": "Cursed Sunflower",
+          "current_rating": 1504,
+          "fights": 11,
+          "tier": "C",
+          "rating_history": [
+            1500,
+            1501,
+            1503,
+            1501,
+            1503,
+            1501,
+            1503,
+            1504,
+            1503,
+            1504,
+            1506,
             1504
           ]
         },
@@ -20283,7 +20283,7 @@
         },
         {
           "name": "Electroluminescent",
-          "current_rating": 1504,
+          "current_rating": 1503,
           "fights": 6,
           "tier": "C",
           "rating_history": [
@@ -20291,9 +20291,9 @@
             1501,
             1503,
             1502,
-            1504,
+            1503,
             1505,
-            1504
+            1503
           ]
         },
         {
@@ -20808,7 +20808,7 @@
             1500,
             1505,
             1499,
-            1506,
+            1505,
             1500
           ]
         },
@@ -20964,19 +20964,6 @@
           ]
         },
         {
-          "name": "Skadoosh",
-          "current_rating": 1499,
-          "fights": 4,
-          "tier": "C",
-          "rating_history": [
-            1500,
-            1515,
-            1499,
-            1514,
-            1499
-          ]
-        },
-        {
           "name": "Alipay",
           "current_rating": 1499,
           "fights": 4,
@@ -20986,6 +20973,19 @@
             1501,
             1499,
             1501,
+            1499
+          ]
+        },
+        {
+          "name": "Skadoosh",
+          "current_rating": 1499,
+          "fights": 4,
+          "tier": "C",
+          "rating_history": [
+            1500,
+            1515,
+            1499,
+            1514,
             1499
           ]
         },
@@ -21945,6 +21945,18 @@
           ]
         },
         {
+          "name": "Double Wedged Sword",
+          "current_rating": 1496,
+          "fights": 3,
+          "tier": "C",
+          "rating_history": [
+            1500,
+            1504,
+            1500,
+            1496
+          ]
+        },
+        {
           "name": "Leo Bot",
           "current_rating": 1496,
           "fights": 37,
@@ -21987,18 +21999,6 @@
             1499,
             1516,
             1505,
-            1496
-          ]
-        },
-        {
-          "name": "Double Wedged Sword",
-          "current_rating": 1496,
-          "fights": 3,
-          "tier": "C",
-          "rating_history": [
-            1500,
-            1504,
-            1500,
             1496
           ]
         },
@@ -22277,13 +22277,13 @@
         },
         {
           "name": "Vertigo",
-          "current_rating": 1490,
+          "current_rating": 1491,
           "fights": 2,
           "tier": "C",
           "rating_history": [
             1500,
             1495,
-            1490
+            1491
           ]
         },
         {
@@ -22464,18 +22464,6 @@
           ]
         },
         {
-          "name": "Driving Practice",
-          "current_rating": 1487,
-          "fights": 3,
-          "tier": "C",
-          "rating_history": [
-            1500,
-            1516,
-            1504,
-            1487
-          ]
-        },
-        {
           "name": "Popsicle",
           "current_rating": 1487,
           "fights": 8,
@@ -22489,6 +22477,18 @@
             1517,
             1511,
             1500,
+            1487
+          ]
+        },
+        {
+          "name": "Driving Practice",
+          "current_rating": 1487,
+          "fights": 3,
+          "tier": "C",
+          "rating_history": [
+            1500,
+            1516,
+            1504,
             1487
           ]
         },
@@ -22579,7 +22579,7 @@
             1499,
             1498,
             1504,
-            1510,
+            1509,
             1515,
             1509,
             1504,
@@ -22744,7 +22744,7 @@
             1506,
             1508,
             1510,
-            1512,
+            1511,
             1510,
             1505,
             1500,
@@ -22922,7 +22922,7 @@
         },
         {
           "name": "Cow 2ls",
-          "current_rating": 1462,
+          "current_rating": 1463,
           "fights": 8,
           "tier": "F",
           "rating_history": [
@@ -22931,15 +22931,15 @@
             1496,
             1495,
             1493,
-            1488,
+            1489,
             1484,
             1473,
-            1462
+            1463
           ]
         },
         {
           "name": "Hunter Bot",
-          "current_rating": 1460,
+          "current_rating": 1461,
           "fights": 15,
           "tier": "F",
           "rating_history": [
@@ -22958,7 +22958,7 @@
             1485,
             1479,
             1471,
-            1460
+            1461
           ]
         },
         {
@@ -23102,7 +23102,7 @@
         },
         {
           "name": "Deez Nutz",
-          "current_rating": 1439,
+          "current_rating": 1440,
           "fights": 8,
           "tier": "F",
           "rating_history": [
@@ -23114,7 +23114,7 @@
             1471,
             1461,
             1450,
-            1439
+            1440
           ]
         },
         {
@@ -28210,7 +28210,7 @@
           "player_a_rating_before": 1500,
           "player_a_rating_after": 1498,
           "player_b_rating_before": 1504,
-          "player_b_rating_after": 1506
+          "player_b_rating_after": 1505
         },
         {
           "event": "cubeboticscombatplants",
@@ -28348,8 +28348,8 @@
           "player_a": "Planta",
           "player_b": "Lopper Bot",
           "player_a_rating_before": 1501,
-          "player_a_rating_after": 1503,
-          "player_b_rating_before": 1506,
+          "player_a_rating_after": 1502,
+          "player_b_rating_before": 1505,
           "player_b_rating_after": 1504
         },
         {
@@ -28388,7 +28388,7 @@
           "player_a": "Thunderstruck",
           "player_b": "Mimikyu",
           "player_a_rating_before": 1496,
-          "player_a_rating_after": 1498,
+          "player_a_rating_after": 1497,
           "player_b_rating_before": 1500,
           "player_b_rating_after": 1498
         },
@@ -28399,7 +28399,7 @@
           "player_b": "Planta",
           "player_a_rating_before": 1504,
           "player_a_rating_after": 1502,
-          "player_b_rating_before": 1503,
+          "player_b_rating_before": 1502,
           "player_b_rating_after": 1504
         },
         {
@@ -28429,7 +28429,7 @@
           "player_b": "Thunderstruck",
           "player_a_rating_before": 1512,
           "player_a_rating_after": 1510,
-          "player_b_rating_before": 1498,
+          "player_b_rating_before": 1497,
           "player_b_rating_after": 1499
         },
         {
@@ -28548,7 +28548,7 @@
           "player_a": "Planta",
           "player_b": "The GOHS Maker",
           "player_a_rating_before": 1507,
-          "player_a_rating_after": 1512,
+          "player_a_rating_after": 1511,
           "player_b_rating_before": 1500,
           "player_b_rating_after": 1495
         },
@@ -28678,7 +28678,7 @@
           "player_a": "Mrkrabs",
           "player_b": "Warhead",
           "player_a_rating_before": 1495,
-          "player_a_rating_after": 1490,
+          "player_a_rating_after": 1491,
           "player_b_rating_before": 1500,
           "player_b_rating_after": 1505
         },
@@ -28699,7 +28699,7 @@
           "player_b": "Planta",
           "player_a_rating_before": 1512,
           "player_a_rating_after": 1507,
-          "player_b_rating_before": 1512,
+          "player_b_rating_before": 1511,
           "player_b_rating_after": 1516
         },
         {
@@ -28900,7 +28900,7 @@
           "player_a_rating_before": 1522,
           "player_a_rating_after": 1516,
           "player_b_rating_before": 1539,
-          "player_b_rating_after": 1545
+          "player_b_rating_after": 1544
         },
         {
           "event": "PP2025Open",
@@ -28918,7 +28918,7 @@
           "player_a": "Sica",
           "player_b": "Deez Nutz",
           "player_a_rating_before": 1538,
-          "player_a_rating_after": 1544,
+          "player_a_rating_after": 1543,
           "player_b_rating_before": 1491,
           "player_b_rating_after": 1486
         },
@@ -28999,7 +28999,7 @@
           "player_b": "Drumstick",
           "player_a_rating_before": 1500,
           "player_a_rating_after": 1495,
-          "player_b_rating_before": 1545,
+          "player_b_rating_before": 1544,
           "player_b_rating_after": 1550
         },
         {
@@ -29017,7 +29017,7 @@
           "timestamp": "2025-05-17T13:34:33",
           "player_a": "Sica",
           "player_b": "B-Annoyed",
-          "player_a_rating_before": 1544,
+          "player_a_rating_before": 1543,
           "player_a_rating_after": 1537,
           "player_b_rating_before": 1506,
           "player_b_rating_after": 1513
@@ -29138,7 +29138,7 @@
           "player_a": "Plifter",
           "player_b": "Popsicle",
           "player_a_rating_before": 1518,
-          "player_a_rating_after": 1524,
+          "player_a_rating_after": 1523,
           "player_b_rating_before": 1506,
           "player_b_rating_after": 1500
         },
@@ -29197,7 +29197,7 @@
           "timestamp": "2025-05-17T14:44:11",
           "player_a": "Plifter",
           "player_b": "Pink Elephants On Parade",
-          "player_a_rating_before": 1524,
+          "player_a_rating_before": 1523,
           "player_a_rating_after": 1517,
           "player_b_rating_before": 1512,
           "player_b_rating_after": 1518
@@ -29308,7 +29308,7 @@
           "player_a": "Drumstick",
           "player_b": "Oreo",
           "player_a_rating_before": 1560,
-          "player_a_rating_after": 1566,
+          "player_a_rating_after": 1565,
           "player_b_rating_before": 1518,
           "player_b_rating_after": 1513
         },
@@ -29337,8 +29337,8 @@
           "timestamp": "2025-05-17T16:24:22",
           "player_a": "Drumstick",
           "player_b": "Pink Elephants On Parade",
-          "player_a_rating_before": 1566,
-          "player_a_rating_after": 1571,
+          "player_a_rating_before": 1565,
+          "player_a_rating_after": 1570,
           "player_b_rating_before": 1524,
           "player_b_rating_after": 1518
         },
@@ -29420,7 +29420,7 @@
           "player_a_rating_before": 1510,
           "player_a_rating_after": 1504,
           "player_b_rating_before": 1520,
-          "player_b_rating_after": 1526
+          "player_b_rating_after": 1525
         },
         {
           "event": "PP2025Open",
@@ -29428,8 +29428,8 @@
           "player_a": "Planta",
           "player_b": "B-Annoyed",
           "player_a_rating_before": 1555,
-          "player_a_rating_after": 1561,
-          "player_b_rating_before": 1526,
+          "player_a_rating_after": 1560,
+          "player_b_rating_before": 1525,
           "player_b_rating_after": 1520
         },
         {
@@ -29439,7 +29439,7 @@
           "player_b": "Planta",
           "player_a_rating_before": 1518,
           "player_a_rating_after": 1513,
-          "player_b_rating_before": 1561,
+          "player_b_rating_before": 1560,
           "player_b_rating_after": 1566
         },
         {
@@ -29447,8 +29447,8 @@
           "timestamp": "2025-05-17T19:15:40",
           "player_a": "Drumstick",
           "player_b": "Planta",
-          "player_a_rating_before": 1571,
-          "player_a_rating_after": 1565,
+          "player_a_rating_before": 1570,
+          "player_a_rating_after": 1564,
           "player_b_rating_before": 1566,
           "player_b_rating_after": 1572
         },
@@ -29487,7 +29487,7 @@
           "timestamp": "2025-09-14T11:45:28",
           "player_a": "Drumstick",
           "player_b": "Deez Nutz",
-          "player_a_rating_before": 1565,
+          "player_a_rating_before": 1564,
           "player_a_rating_after": 1573,
           "player_b_rating_before": 1480,
           "player_b_rating_after": 1472
@@ -29538,7 +29538,7 @@
           "player_a": "B-Annoyed",
           "player_b": "Leo Bot",
           "player_a_rating_before": 1508,
-          "player_a_rating_after": 1520,
+          "player_a_rating_after": 1519,
           "player_b_rating_before": 1511,
           "player_b_rating_after": 1500
         },
@@ -29558,7 +29558,7 @@
           "player_a": "Planta",
           "player_b": "Sprinkle",
           "player_a_rating_before": 1580,
-          "player_a_rating_after": 1589,
+          "player_a_rating_after": 1588,
           "player_b_rating_before": 1513,
           "player_b_rating_after": 1504
         },
@@ -29639,7 +29639,7 @@
           "player_b": "B-Annoyed",
           "player_a_rating_before": 1502,
           "player_a_rating_after": 1492,
-          "player_b_rating_before": 1520,
+          "player_b_rating_before": 1519,
           "player_b_rating_after": 1530
         },
         {
@@ -29648,7 +29648,7 @@
           "player_a": "Drumstick",
           "player_b": "Sica",
           "player_a_rating_before": 1582,
-          "player_a_rating_after": 1593,
+          "player_a_rating_after": 1592,
           "player_b_rating_before": 1565,
           "player_b_rating_after": 1555
         },
@@ -29677,8 +29677,8 @@
           "timestamp": "2025-09-14T15:48:26",
           "player_a": "Planta",
           "player_b": "Mod Bot",
-          "player_a_rating_before": 1589,
-          "player_a_rating_after": 1577,
+          "player_a_rating_before": 1588,
+          "player_a_rating_after": 1576,
           "player_b_rating_before": 1550,
           "player_b_rating_after": 1562
         },
@@ -29709,25 +29709,25 @@
           "player_b": "Drumstick",
           "player_a_rating_before": 1562,
           "player_a_rating_after": 1552,
-          "player_b_rating_before": 1593,
-          "player_b_rating_after": 1603
+          "player_b_rating_before": 1592,
+          "player_b_rating_after": 1602
         },
         {
           "event": "MFOCPlant2025",
           "timestamp": "2025-09-14T16:41:27",
           "player_a": "Planta",
           "player_b": "B-Annoyed",
-          "player_a_rating_before": 1577,
-          "player_a_rating_after": 1587,
+          "player_a_rating_before": 1576,
+          "player_a_rating_after": 1586,
           "player_b_rating_before": 1540,
-          "player_b_rating_after": 1531
+          "player_b_rating_after": 1530
         },
         {
           "event": "MFOCPlant2025",
           "timestamp": "2025-09-14T16:52:48",
           "player_a": "Planta",
           "player_b": "Danger Zone",
-          "player_a_rating_before": 1587,
+          "player_a_rating_before": 1586,
           "player_a_rating_after": 1596,
           "player_b_rating_before": 1535,
           "player_b_rating_after": 1526
@@ -29740,17 +29740,17 @@
           "player_a_rating_before": 1552,
           "player_a_rating_after": 1542,
           "player_b_rating_before": 1596,
-          "player_b_rating_after": 1606
+          "player_b_rating_after": 1605
         },
         {
           "event": "MFOCPlant2025",
           "timestamp": "2025-09-14T17:27:08",
           "player_a": "Drumstick",
           "player_b": "Planta",
-          "player_a_rating_before": 1603,
-          "player_a_rating_after": 1614,
-          "player_b_rating_before": 1606,
-          "player_b_rating_after": 1595
+          "player_a_rating_before": 1602,
+          "player_a_rating_after": 1613,
+          "player_b_rating_before": 1605,
+          "player_b_rating_after": 1594
         },
         {
           "event": "2spookyplant",
@@ -29800,7 +29800,7 @@
           "player_a_rating_before": 1500,
           "player_a_rating_after": 1511,
           "player_b_rating_before": 1461,
-          "player_b_rating_after": 1450
+          "player_b_rating_after": 1451
         },
         {
           "event": "2spookyplant",
@@ -29817,8 +29817,8 @@
           "timestamp": "2025-10-11T12:55:15",
           "player_a": "B-Annoyed",
           "player_b": "Milk",
-          "player_a_rating_before": 1531,
-          "player_a_rating_after": 1542,
+          "player_a_rating_before": 1530,
+          "player_a_rating_after": 1541,
           "player_b_rating_before": 1495,
           "player_b_rating_after": 1484
         },
@@ -29857,7 +29857,7 @@
           "timestamp": "2025-10-11T13:46:47",
           "player_a": "Deez Nutz",
           "player_b": "Pink Elephants On Parade",
-          "player_a_rating_before": 1450,
+          "player_a_rating_before": 1451,
           "player_a_rating_after": 1440,
           "player_b_rating_before": 1500,
           "player_b_rating_after": 1511
@@ -29890,7 +29890,7 @@
           "player_a_rating_before": 1515,
           "player_a_rating_after": 1528,
           "player_b_rating_before": 1538,
-          "player_b_rating_after": 1525
+          "player_b_rating_after": 1524
         },
         {
           "event": "2spookyplant",
@@ -29907,8 +29907,8 @@
           "timestamp": "2025-10-11T15:20:17",
           "player_a": "B-Annoyed",
           "player_b": "Mimikyu",
-          "player_a_rating_before": 1542,
-          "player_a_rating_after": 1553,
+          "player_a_rating_before": 1541,
+          "player_a_rating_after": 1552,
           "player_b_rating_before": 1505,
           "player_b_rating_after": 1494
         },
@@ -29927,7 +29927,7 @@
           "timestamp": "2025-10-11T16:05:29",
           "player_a": "Danger Zone",
           "player_b": "Pink Elephants On Parade",
-          "player_a_rating_before": 1525,
+          "player_a_rating_before": 1524,
           "player_a_rating_after": 1536,
           "player_b_rating_before": 1511,
           "player_b_rating_after": 1499
@@ -29948,7 +29948,7 @@
           "player_a": "Momento",
           "player_b": "Tidal Wave",
           "player_a_rating_before": 1499,
-          "player_a_rating_after": 1486,
+          "player_a_rating_after": 1487,
           "player_b_rating_before": 1501,
           "player_b_rating_after": 1513
         },
@@ -29959,7 +29959,7 @@
           "player_b": "B-Annoyed",
           "player_a_rating_before": 1525,
           "player_a_rating_after": 1514,
-          "player_b_rating_before": 1553,
+          "player_b_rating_before": 1552,
           "player_b_rating_after": 1564
         },
         {
@@ -30000,7 +30000,7 @@
           "player_a_rating_before": 1518,
           "player_a_rating_after": 1530,
           "player_b_rating_before": 1525,
-          "player_b_rating_after": 1513
+          "player_b_rating_after": 1512
         },
         {
           "event": "2spookyplant",
@@ -30050,7 +30050,7 @@
           "player_a_rating_before": 1597,
           "player_a_rating_after": 1584,
           "player_b_rating_before": 1582,
-          "player_b_rating_after": 1595
+          "player_b_rating_after": 1594
         },
         {
           "event": "MMM26Plants",
@@ -30137,8 +30137,8 @@
           "timestamp": "2026-03-21T18:36:43",
           "player_a": "Danger Zone",
           "player_b": "Lopper Bot",
-          "player_a_rating_before": 1595,
-          "player_a_rating_after": 1608,
+          "player_a_rating_before": 1594,
+          "player_a_rating_after": 1607,
           "player_b_rating_before": 1527,
           "player_b_rating_after": 1514
         },
@@ -30180,7 +30180,7 @@
           "player_a_rating_before": 1484,
           "player_a_rating_after": 1499,
           "player_b_rating_before": 1469,
-          "player_b_rating_after": 1453
+          "player_b_rating_after": 1454
         },
         {
           "event": "MMM26Plants",
@@ -30247,8 +30247,8 @@
           "timestamp": "2026-03-21T20:57:05",
           "player_a": "Danger Zone",
           "player_b": "Short Circuit",
-          "player_a_rating_before": 1608,
-          "player_a_rating_after": 1620,
+          "player_a_rating_before": 1607,
+          "player_a_rating_after": 1619,
           "player_b_rating_before": 1516,
           "player_b_rating_after": 1504
         },
@@ -30258,7 +30258,7 @@
           "player_a": "Sica",
           "player_b": "Squareup",
           "player_a_rating_before": 1526,
-          "player_a_rating_after": 1541,
+          "player_a_rating_after": 1540,
           "player_b_rating_before": 1501,
           "player_b_rating_after": 1486
         },
@@ -30309,7 +30309,7 @@
           "player_b": "Sica",
           "player_a_rating_before": 1539,
           "player_a_rating_after": 1555,
-          "player_b_rating_before": 1541,
+          "player_b_rating_before": 1540,
           "player_b_rating_after": 1524
         },
         {
@@ -30327,7 +30327,7 @@
           "timestamp": "2026-03-21T21:44:59",
           "player_a": "Danger Zone",
           "player_b": "Cash Grab",
-          "player_a_rating_before": 1620,
+          "player_a_rating_before": 1619,
           "player_a_rating_after": 1632,
           "player_b_rating_before": 1548,
           "player_b_rating_after": 1536
@@ -30449,7 +30449,7 @@
           "player_b": "Milk",
           "player_a_rating_before": 1503,
           "player_a_rating_after": 1517,
-          "player_b_rating_before": 1453,
+          "player_b_rating_before": 1454,
           "player_b_rating_after": 1440
         },
         {
@@ -30517,7 +30517,7 @@
           "timestamp": "2026-04-26T06:16:19",
           "player_a": "Drumstick",
           "player_b": "Driving Practice",
-          "player_a_rating_before": 1614,
+          "player_a_rating_before": 1613,
           "player_a_rating_after": 1625,
           "player_b_rating_before": 1516,
           "player_b_rating_after": 1504
@@ -30538,7 +30538,7 @@
           "player_a": "B-Annoyed",
           "player_b": "Dragster",
           "player_a_rating_before": 1541,
-          "player_a_rating_after": 1524,
+          "player_a_rating_after": 1523,
           "player_b_rating_before": 1515,
           "player_b_rating_after": 1533
         },
@@ -30578,7 +30578,7 @@
           "player_a": "Zippleback",
           "player_b": "Horzor",
           "player_a_rating_before": 1574,
-          "player_a_rating_after": 1588,
+          "player_a_rating_after": 1587,
           "player_b_rating_before": 1516,
           "player_b_rating_after": 1503
         },
@@ -30588,7 +30588,7 @@
           "player_a": "Mod Bot",
           "player_b": "Squareup",
           "player_a_rating_before": 1538,
-          "player_a_rating_after": 1553,
+          "player_a_rating_after": 1552,
           "player_b_rating_before": 1502,
           "player_b_rating_after": 1488
         },
@@ -30617,7 +30617,7 @@
           "timestamp": "2026-04-26T08:42:09",
           "player_a": "B-Annoyed",
           "player_b": "Larry The Lobster",
-          "player_a_rating_before": 1524,
+          "player_a_rating_before": 1523,
           "player_a_rating_after": 1537,
           "player_b_rating_before": 1471,
           "player_b_rating_after": 1457
@@ -30648,7 +30648,7 @@
           "player_a": "Danger Zone",
           "player_b": "Amogus",
           "player_a_rating_before": 1639,
-          "player_a_rating_after": 1648,
+          "player_a_rating_after": 1647,
           "player_b_rating_before": 1473,
           "player_b_rating_after": 1464
         },
@@ -30739,7 +30739,7 @@
           "player_b": "Danger Zone",
           "player_a_rating_before": 1529,
           "player_a_rating_after": 1518,
-          "player_b_rating_before": 1648,
+          "player_b_rating_before": 1647,
           "player_b_rating_after": 1658
         },
         {
@@ -30747,9 +30747,9 @@
           "timestamp": "2026-04-27T03:52:17",
           "player_a": "Zippleback",
           "player_b": "Mod Bot",
-          "player_a_rating_before": 1588,
+          "player_a_rating_before": 1587,
           "player_a_rating_after": 1602,
-          "player_b_rating_before": 1553,
+          "player_b_rating_before": 1552,
           "player_b_rating_after": 1538
         },
         {
@@ -30780,7 +30780,7 @@
           "player_a_rating_before": 1538,
           "player_a_rating_after": 1523,
           "player_b_rating_before": 1552,
-          "player_b_rating_after": 1568
+          "player_b_rating_after": 1567
         },
         {
           "event": "catcplant",
@@ -30798,7 +30798,7 @@
           "player_a": "Drumstick",
           "player_b": "Sica",
           "player_a_rating_before": 1636,
-          "player_a_rating_after": 1649,
+          "player_a_rating_after": 1648,
           "player_b_rating_before": 1556,
           "player_b_rating_after": 1543
         },
@@ -30817,7 +30817,7 @@
           "timestamp": "2026-04-27T05:54:05",
           "player_a": "B-Annoyed",
           "player_b": "ARCSTAR",
-          "player_a_rating_before": 1568,
+          "player_a_rating_before": 1567,
           "player_a_rating_after": 1582,
           "player_b_rating_before": 1538,
           "player_b_rating_after": 1524
@@ -30830,7 +30830,7 @@
           "player_a_rating_before": 1548,
           "player_a_rating_after": 1567,
           "player_b_rating_before": 1602,
-          "player_b_rating_after": 1584
+          "player_b_rating_after": 1583
         },
         {
           "event": "catcplant",
@@ -30847,7 +30847,7 @@
           "timestamp": "2026-04-27T06:24:45",
           "player_a": "Drumstick",
           "player_b": "Nobody It's A Tie!",
-          "player_a_rating_before": 1649,
+          "player_a_rating_before": 1648,
           "player_a_rating_after": 1629,
           "player_b_rating_before": 1567,
           "player_b_rating_after": 1587
@@ -30857,7 +30857,7 @@
           "timestamp": "2026-04-27T06:29:57",
           "player_a": "Zippleback",
           "player_b": "Dragster",
-          "player_a_rating_before": 1584,
+          "player_a_rating_before": 1583,
           "player_a_rating_after": 1566,
           "player_b_rating_before": 1555,
           "player_b_rating_after": 1572
@@ -30890,7 +30890,7 @@
           "player_a_rating_before": 1587,
           "player_a_rating_after": 1573,
           "player_b_rating_before": 1643,
-          "player_b_rating_after": 1657
+          "player_b_rating_after": 1656
         },
         {
           "event": "PLADecay",
@@ -30918,7 +30918,7 @@
           "player_a": "Sica",
           "player_b": "First Attempt",
           "player_a_rating_before": 1546,
-          "player_a_rating_after": 1560,
+          "player_a_rating_after": 1559,
           "player_b_rating_before": 1500,
           "player_b_rating_after": 1486
         },
@@ -30977,7 +30977,7 @@
           "timestamp": "2026-06-28T03:03:01",
           "player_a": "Drumstick",
           "player_b": "Eliminator",
-          "player_a_rating_before": 1657,
+          "player_a_rating_before": 1656,
           "player_a_rating_after": 1665,
           "player_b_rating_before": 1486,
           "player_b_rating_after": 1477
@@ -30999,7 +30999,7 @@
           "player_b": "Sica",
           "player_a_rating_before": 1601,
           "player_a_rating_after": 1615,
-          "player_b_rating_before": 1560,
+          "player_b_rating_before": 1559,
           "player_b_rating_after": 1545
         },
         {
@@ -31018,7 +31018,7 @@
           "player_a": "Drumstick",
           "player_b": "Redline",
           "player_a_rating_before": 1665,
-          "player_a_rating_after": 1675,
+          "player_a_rating_after": 1674,
           "player_b_rating_before": 1516,
           "player_b_rating_after": 1506
         },
@@ -31078,9 +31078,9 @@
           "player_a": "Danger Zone",
           "player_b": "Killer Beeze",
           "player_a_rating_before": 1666,
-          "player_a_rating_after": 1648,
+          "player_a_rating_after": 1647,
           "player_b_rating_before": 1615,
-          "player_b_rating_after": 1634
+          "player_b_rating_after": 1633
         },
         {
           "event": "PLADecay",
@@ -31127,7 +31127,7 @@
           "timestamp": "2026-06-28T04:45:43",
           "player_a": "Drumstick",
           "player_b": "B-Annoyed",
-          "player_a_rating_before": 1675,
+          "player_a_rating_before": 1674,
           "player_a_rating_after": 1687,
           "player_b_rating_before": 1594,
           "player_b_rating_after": 1582
@@ -31138,8 +31138,8 @@
           "player_a": "Drumstick",
           "player_b": "Killer Beeze",
           "player_a_rating_before": 1687,
-          "player_a_rating_after": 1669,
-          "player_b_rating_before": 1634,
+          "player_a_rating_after": 1668,
+          "player_b_rating_before": 1633,
           "player_b_rating_after": 1652
         },
         {
@@ -31187,7 +31187,7 @@
           "timestamp": "2026-06-28T05:43:48",
           "player_a": "Danger Zone",
           "player_b": "Zippleback",
-          "player_a_rating_before": 1648,
+          "player_a_rating_before": 1647,
           "player_a_rating_after": 1661,
           "player_b_rating_before": 1590,
           "player_b_rating_after": 1577
@@ -31198,7 +31198,7 @@
           "player_a": "B-Annoyed",
           "player_b": "Mo Magnets Mo Problems",
           "player_a_rating_before": 1582,
-          "player_a_rating_after": 1597,
+          "player_a_rating_after": 1596,
           "player_b_rating_before": 1551,
           "player_b_rating_after": 1536
         },
@@ -31209,7 +31209,7 @@
           "player_b": "B-Annoyed",
           "player_a_rating_before": 1661,
           "player_a_rating_after": 1642,
-          "player_b_rating_before": 1597,
+          "player_b_rating_before": 1596,
           "player_b_rating_after": 1615
         },
         {
@@ -31217,7 +31217,7 @@
           "timestamp": "2026-06-28T06:53:29",
           "player_a": "Drumstick",
           "player_b": "B-Annoyed",
-          "player_a_rating_before": 1669,
+          "player_a_rating_before": 1668,
           "player_a_rating_after": 1682,
           "player_b_rating_before": 1615,
           "player_b_rating_after": 1602
@@ -31347,7 +31347,7 @@
           "timestamp": "2026-09-13T02:31:33",
           "player_a": "Planta",
           "player_b": "Furious",
-          "player_a_rating_before": 1595,
+          "player_a_rating_before": 1594,
           "player_a_rating_after": 1607,
           "player_b_rating_before": 1516,
           "player_b_rating_after": 1504
@@ -31428,7 +31428,7 @@
           "player_a": "Drumstick",
           "player_b": "Trunk Nugget",
           "player_a_rating_before": 1674,
-          "player_a_rating_after": 1652,
+          "player_a_rating_after": 1651,
           "player_b_rating_before": 1516,
           "player_b_rating_after": 1539
         },
@@ -31458,7 +31458,7 @@
           "player_a": "Zippleback",
           "player_b": "Fragment",
           "player_a_rating_before": 1590,
-          "player_a_rating_after": 1604,
+          "player_a_rating_after": 1603,
           "player_b_rating_before": 1533,
           "player_b_rating_after": 1520
         },
@@ -31468,7 +31468,7 @@
           "player_a": "Planta",
           "player_b": "Battle Duck",
           "player_a_rating_before": 1607,
-          "player_a_rating_after": 1619,
+          "player_a_rating_after": 1618,
           "player_b_rating_before": 1515,
           "player_b_rating_after": 1503
         },
@@ -31519,7 +31519,7 @@
           "player_b": "Zippleback",
           "player_a_rating_before": 1539,
           "player_a_rating_after": 1558,
-          "player_b_rating_before": 1604,
+          "player_b_rating_before": 1603,
           "player_b_rating_after": 1585
         },
         {
@@ -31567,7 +31567,7 @@
           "timestamp": "2026-09-13T22:42:45",
           "player_a": "Drumstick",
           "player_b": "Furious",
-          "player_a_rating_before": 1652,
+          "player_a_rating_before": 1651,
           "player_a_rating_after": 1662,
           "player_b_rating_before": 1533,
           "player_b_rating_after": 1522
@@ -31587,10 +31587,10 @@
           "timestamp": "2026-09-13T22:44:00",
           "player_a": "Planta",
           "player_b": "B-Annoyed",
-          "player_a_rating_before": 1619,
+          "player_a_rating_before": 1618,
           "player_a_rating_after": 1635,
           "player_b_rating_before": 1626,
-          "player_b_rating_after": 1610
+          "player_b_rating_after": 1609
         },
         {
           "event": "MFOCplant2026",
@@ -31620,14 +31620,14 @@
           "player_a_rating_before": 1558,
           "player_a_rating_after": 1545,
           "player_b_rating_before": 1635,
-          "player_b_rating_after": 1648
+          "player_b_rating_after": 1647
         },
         {
           "event": "MFOCplant2026",
           "timestamp": "2026-09-13T23:29:38",
           "player_a": "B-Annoyed",
           "player_b": "Drumstick",
-          "player_a_rating_before": 1610,
+          "player_a_rating_before": 1609,
           "player_a_rating_after": 1596,
           "player_b_rating_before": 1673,
           "player_b_rating_after": 1686
@@ -31660,17 +31660,17 @@
           "player_a_rating_before": 1545,
           "player_a_rating_after": 1568,
           "player_b_rating_before": 1698,
-          "player_b_rating_after": 1676
+          "player_b_rating_after": 1675
         },
         {
           "event": "MFOCplant2026",
           "timestamp": "2026-09-14T02:03:46",
           "player_a": "Planta",
           "player_b": "Trunk Nugget",
-          "player_a_rating_before": 1648,
+          "player_a_rating_before": 1647,
           "player_a_rating_after": 1628,
           "player_b_rating_before": 1568,
-          "player_b_rating_after": 1588
+          "player_b_rating_after": 1587
         },
         {
           "event": "scaryplant",
@@ -32080,7 +32080,7 @@
           "player_a_rating_before": 1645,
           "player_a_rating_after": 1659,
           "player_b_rating_before": 1590,
-          "player_b_rating_after": 1577
+          "player_b_rating_after": 1576
         },
         {
           "event": "scaryplant",
@@ -32089,7 +32089,7 @@
           "player_b": "Thumbsup",
           "player_a_rating_before": 1636,
           "player_a_rating_after": 1617,
-          "player_b_rating_before": 1577,
+          "player_b_rating_before": 1576,
           "player_b_rating_after": 1595
         },
         {
@@ -32280,7 +32280,7 @@
           "player_a_rating_before": 1515,
           "player_a_rating_after": 1505,
           "player_b_rating_before": 1641,
-          "player_b_rating_after": 1652
+          "player_b_rating_after": 1651
         },
         {
           "event": "hive26-plant",
@@ -32428,8 +32428,8 @@
           "player_a": "Planta",
           "player_b": "Zippleback",
           "player_a_rating_before": 1639,
-          "player_a_rating_after": 1656,
-          "player_b_rating_before": 1652,
+          "player_a_rating_after": 1655,
+          "player_b_rating_before": 1651,
           "player_b_rating_after": 1635
         },
         {
@@ -32507,7 +32507,7 @@
           "timestamp": "2026-11-21T23:01:17",
           "player_a": "Planta",
           "player_b": "Sica",
-          "player_a_rating_before": 1656,
+          "player_a_rating_before": 1655,
           "player_a_rating_after": 1668,
           "player_b_rating_before": 1584,
           "player_b_rating_after": 1571
@@ -32550,7 +32550,7 @@
           "player_a_rating_before": 1517,
           "player_a_rating_after": 1507,
           "player_b_rating_before": 1659,
-          "player_b_rating_after": 1669
+          "player_b_rating_after": 1668
         },
         {
           "event": "hive26-plant",
@@ -32587,7 +32587,7 @@
           "timestamp": "2026-11-21T23:47:15",
           "player_a": "B-Annoyed",
           "player_b": "Sica",
-          "player_a_rating_before": 1669,
+          "player_a_rating_before": 1668,
           "player_a_rating_after": 1680,
           "player_b_rating_before": 1571,
           "player_b_rating_after": 1560
@@ -32618,7 +32618,7 @@
           "player_a": "Planta",
           "player_b": "Cash Grab",
           "player_a_rating_before": 1678,
-          "player_a_rating_after": 1692,
+          "player_a_rating_after": 1691,
           "player_b_rating_before": 1616,
           "player_b_rating_after": 1603
         }
@@ -32653,7 +32653,7 @@
     },
     "3lb": {
       "metadata": {
-        "generated_at": "2026-12-28T08:55:31.856101",
+        "generated_at": "2026-12-29T10:05:15.797007",
         "generator": "SCAR_ELO Calculator",
         "version": "1.0",
         "elo_parameters": {
@@ -32735,25 +32735,25 @@
             1512,
             1514,
             1515,
-            1523,
+            1522,
             1530,
             1538,
-            1546,
+            1545,
             1553,
             1540,
             1550,
             1559,
-            1569,
-            1578,
+            1568,
+            1577,
             1587,
             1596,
-            1606,
-            1615,
-            1624,
+            1605,
+            1614,
+            1623,
             1603,
-            1615,
-            1625,
-            1638,
+            1614,
+            1624,
+            1637,
             1650
           ]
         },
@@ -32775,7 +32775,7 @@
             1513,
             1525,
             1535,
-            1526,
+            1525,
             1541,
             1556,
             1539,
@@ -32853,7 +32853,7 @@
             1540,
             1547,
             1539,
-            1547,
+            1546,
             1539,
             1548,
             1536,
@@ -32914,7 +32914,7 @@
             1529,
             1544,
             1559,
-            1574,
+            1573,
             1556
           ]
         },
@@ -32985,7 +32985,7 @@
             1519,
             1527,
             1519,
-            1508,
+            1507,
             1496,
             1509,
             1521,
@@ -32993,7 +32993,7 @@
             1546,
             1561,
             1574,
-            1589,
+            1588,
             1571,
             1555,
             1565,
@@ -33033,10 +33033,10 @@
             1498,
             1500,
             1498,
-            1485,
+            1486,
             1498,
             1510,
-            1523,
+            1522,
             1510,
             1526,
             1546,
@@ -33076,7 +33076,7 @@
             1520,
             1530,
             1519,
-            1531,
+            1530,
             1520,
             1536,
             1551,
@@ -33115,7 +33115,7 @@
         },
         {
           "name": "Hangry Hedgehogs",
-          "current_rating": 1526,
+          "current_rating": 1527,
           "fights": 53,
           "tier": "B",
           "rating_history": [
@@ -33171,13 +33171,13 @@
             1493,
             1509,
             1525,
-            1541,
-            1526
+            1542,
+            1527
           ]
         },
         {
           "name": "Jimbo",
-          "current_rating": 1524,
+          "current_rating": 1523,
           "fights": 6,
           "tier": "B",
           "rating_history": [
@@ -33187,7 +33187,7 @@
             1532,
             1543,
             1532,
-            1524
+            1523
           ]
         },
         {
@@ -33235,10 +33235,10 @@
             1541,
             1523,
             1537,
-            1519,
+            1518,
             1503,
             1518,
-            1534,
+            1533,
             1517,
             1532,
             1515,
@@ -33322,14 +33322,14 @@
             1496,
             1508,
             1497,
-            1509,
+            1508,
             1499,
             1483,
             1500,
             1482,
             1498,
             1483,
-            1500,
+            1499,
             1516,
             1532,
             1516,
@@ -33349,7 +33349,7 @@
             1510,
             1522,
             1533,
-            1523,
+            1522,
             1514
           ]
         },
@@ -33424,7 +33424,7 @@
             1517,
             1509,
             1491,
-            1508,
+            1507,
             1523,
             1507
           ]
@@ -33866,7 +33866,7 @@
             1489,
             1502,
             1513,
-            1525,
+            1524,
             1514,
             1504,
             1488,
@@ -34581,13 +34581,13 @@
         },
         {
           "name": "Culverizer",
-          "current_rating": 1484,
+          "current_rating": 1485,
           "fights": 2,
           "tier": "C",
           "rating_history": [
             1500,
             1492,
-            1484
+            1485
           ]
         },
         {
@@ -34614,6 +34614,17 @@
           ]
         },
         {
+          "name": "Applesauce",
+          "current_rating": 1484,
+          "fights": 2,
+          "tier": "C",
+          "rating_history": [
+            1500,
+            1492,
+            1484
+          ]
+        },
+        {
           "name": "Luckypunk",
           "current_rating": 1484,
           "fights": 3,
@@ -34626,21 +34637,10 @@
           ]
         },
         {
-          "name": "Applesauce",
-          "current_rating": 1484,
-          "fights": 2,
-          "tier": "C",
-          "rating_history": [
-            1500,
-            1492,
-            1484
-          ]
-        },
-        {
           "name": "Lava Monkey",
           "current_rating": 1484,
           "fights": 3,
-          "tier": "C",
+          "tier": "D",
           "rating_history": [
             1500,
             1483,
@@ -34802,6 +34802,17 @@
           ]
         },
         {
+          "name": "Gemini",
+          "current_rating": 1478,
+          "fights": 2,
+          "tier": "D",
+          "rating_history": [
+            1500,
+            1489,
+            1478
+          ]
+        },
+        {
           "name": "Drop Bear",
           "current_rating": 1478,
           "fights": 26,
@@ -34832,18 +34843,7 @@
             1494,
             1487,
             1476,
-            1487,
-            1478
-          ]
-        },
-        {
-          "name": "Gemini",
-          "current_rating": 1478,
-          "fights": 2,
-          "tier": "D",
-          "rating_history": [
-            1500,
-            1489,
+            1488,
             1478
           ]
         },
@@ -38289,7 +38289,7 @@
           "player_a_rating_before": 1517,
           "player_a_rating_after": 1509,
           "player_b_rating_before": 1516,
-          "player_b_rating_after": 1524
+          "player_b_rating_after": 1523
         },
         {
           "event": "DUTS253lb",
@@ -38386,7 +38386,7 @@
           "timestamp": "2025-07-09T00:01:09",
           "player_a": "Strikeout",
           "player_b": "Twisted Sister",
-          "player_a_rating_before": 1524,
+          "player_a_rating_before": 1523,
           "player_a_rating_after": 1531,
           "player_b_rating_before": 1509,
           "player_b_rating_after": 1502
@@ -38399,7 +38399,7 @@
           "player_a_rating_before": 1487,
           "player_a_rating_after": 1495,
           "player_b_rating_before": 1492,
-          "player_b_rating_after": 1484
+          "player_b_rating_after": 1485
         },
         {
           "event": "DUTS253lb",
@@ -38417,9 +38417,9 @@
           "player_a": "Count3rpunch",
           "player_b": "Hangry Hedgehogs",
           "player_a_rating_before": 1500,
-          "player_a_rating_after": 1509,
+          "player_a_rating_after": 1508,
           "player_b_rating_before": 1517,
-          "player_b_rating_after": 1508
+          "player_b_rating_after": 1509
         },
         {
           "event": "DUTS253lb",
@@ -38478,7 +38478,7 @@
           "player_b": "Count3rpunch",
           "player_a_rating_before": 1512,
           "player_a_rating_after": 1504,
-          "player_b_rating_before": 1509,
+          "player_b_rating_before": 1508,
           "player_b_rating_after": 1516
         },
         {
@@ -38507,7 +38507,7 @@
           "player_a": "MAG",
           "player_b": "Droopy",
           "player_a_rating_before": 1547,
-          "player_a_rating_after": 1540,
+          "player_a_rating_after": 1539,
           "player_b_rating_before": 1538,
           "player_b_rating_after": 1546
         },
@@ -38526,7 +38526,7 @@
           "timestamp": "2025-07-09T02:09:04",
           "player_a": "MAG",
           "player_b": "Sandstorm",
-          "player_a_rating_before": 1540,
+          "player_a_rating_before": 1539,
           "player_a_rating_after": 1547,
           "player_b_rating_before": 1527,
           "player_b_rating_after": 1520
@@ -38596,7 +38596,7 @@
           "timestamp": "2025-09-13T21:19:06",
           "player_a": "Hangry Hedgehogs",
           "player_b": "Wilbur",
-          "player_a_rating_before": 1508,
+          "player_a_rating_before": 1509,
           "player_a_rating_after": 1519,
           "player_b_rating_before": 1498,
           "player_b_rating_after": 1488
@@ -38677,7 +38677,7 @@
           "player_a": "Sandstorm",
           "player_b": "Z3phyr",
           "player_a_rating_before": 1508,
-          "player_a_rating_after": 1496,
+          "player_a_rating_after": 1497,
           "player_b_rating_before": 1489,
           "player_b_rating_after": 1501
         },
@@ -38829,7 +38829,7 @@
           "player_a_rating_before": 1499,
           "player_a_rating_after": 1490,
           "player_b_rating_before": 1550,
-          "player_b_rating_after": 1560
+          "player_b_rating_after": 1559
         },
         {
           "event": "MFOC3lb2025",
@@ -38896,7 +38896,7 @@
           "timestamp": "2025-09-14T15:59:58",
           "player_a": "Droopy",
           "player_b": "Scorpio",
-          "player_a_rating_before": 1560,
+          "player_a_rating_before": 1559,
           "player_a_rating_after": 1569,
           "player_b_rating_before": 1509,
           "player_b_rating_after": 1500
@@ -38949,7 +38949,7 @@
           "player_a_rating_before": 1525,
           "player_a_rating_after": 1514,
           "player_b_rating_before": 1533,
-          "player_b_rating_after": 1544
+          "player_b_rating_after": 1543
         },
         {
           "event": "MFOC3lb2025",
@@ -38987,7 +38987,7 @@
           "player_a": "Droopy",
           "player_b": "Venator",
           "player_a_rating_before": 1578,
-          "player_a_rating_after": 1588,
+          "player_a_rating_after": 1587,
           "player_b_rating_before": 1536,
           "player_b_rating_after": 1526
         },
@@ -38996,7 +38996,7 @@
           "timestamp": "2025-09-14T18:34:08",
           "player_a": "Jimbo",
           "player_b": "Strikepoint",
-          "player_a_rating_before": 1544,
+          "player_a_rating_before": 1543,
           "player_a_rating_after": 1533,
           "player_b_rating_before": 1551,
           "player_b_rating_after": 1562
@@ -39018,8 +39018,8 @@
           "player_b": "Droopy",
           "player_a_rating_before": 1523,
           "player_a_rating_after": 1514,
-          "player_b_rating_before": 1588,
-          "player_b_rating_after": 1597
+          "player_b_rating_before": 1587,
+          "player_b_rating_after": 1596
         },
         {
           "event": "MFOC3lb2025",
@@ -39036,7 +39036,7 @@
           "timestamp": "2025-09-14T19:41:06",
           "player_a": "Droopy",
           "player_b": "Z3phyr",
-          "player_a_rating_before": 1597,
+          "player_a_rating_before": 1596,
           "player_a_rating_after": 1606,
           "player_b_rating_before": 1554,
           "player_b_rating_after": 1545
@@ -39057,7 +39057,7 @@
           "player_a": "Strikepoint",
           "player_b": "Droopy",
           "player_a_rating_before": 1562,
-          "player_a_rating_after": 1553,
+          "player_a_rating_after": 1552,
           "player_b_rating_before": 1615,
           "player_b_rating_after": 1624
         },
@@ -39077,7 +39077,7 @@
           "player_a": "Deep Thought",
           "player_b": "Impact",
           "player_a_rating_before": 1500,
-          "player_a_rating_after": 1487,
+          "player_a_rating_after": 1488,
           "player_b_rating_before": 1495,
           "player_b_rating_after": 1508
         },
@@ -39096,7 +39096,7 @@
           "timestamp": "2025-10-12T14:54:22",
           "player_a": "Sandstorm",
           "player_b": "Horridus",
-          "player_a_rating_before": 1496,
+          "player_a_rating_before": 1497,
           "player_a_rating_after": 1509,
           "player_b_rating_before": 1508,
           "player_b_rating_after": 1495
@@ -39147,8 +39147,8 @@
           "player_a": "Peter",
           "player_b": "Deep Thought",
           "player_a_rating_before": 1492,
-          "player_a_rating_after": 1479,
-          "player_b_rating_before": 1487,
+          "player_a_rating_after": 1480,
+          "player_b_rating_before": 1488,
           "player_b_rating_after": 1500
         },
         {
@@ -39217,7 +39217,7 @@
           "player_a": "Supreme 📏",
           "player_b": "Horridus",
           "player_a_rating_before": 1510,
-          "player_a_rating_after": 1523,
+          "player_a_rating_after": 1522,
           "player_b_rating_before": 1519,
           "player_b_rating_after": 1507
         },
@@ -39238,7 +39238,7 @@
           "player_b": "Supreme 📏",
           "player_a_rating_before": 1523,
           "player_a_rating_after": 1511,
-          "player_b_rating_before": 1523,
+          "player_b_rating_before": 1522,
           "player_b_rating_after": 1535
         },
         {
@@ -39307,9 +39307,9 @@
           "player_a": "Yonah",
           "player_b": "Droopy",
           "player_a_rating_before": 1526,
-          "player_a_rating_after": 1547,
+          "player_a_rating_after": 1546,
           "player_b_rating_before": 1624,
-          "player_b_rating_after": 1604
+          "player_b_rating_after": 1603
         },
         {
           "event": "MBB3lb26",
@@ -39338,7 +39338,7 @@
           "player_b": "Yonah",
           "player_a_rating_before": 1538,
           "player_a_rating_after": 1554,
-          "player_b_rating_before": 1547,
+          "player_b_rating_before": 1546,
           "player_b_rating_after": 1530
         },
         {
@@ -39348,7 +39348,7 @@
           "player_b": "Droopy",
           "player_a_rating_before": 1496,
           "player_a_rating_after": 1485,
-          "player_b_rating_before": 1604,
+          "player_b_rating_before": 1603,
           "player_b_rating_after": 1615
         },
         {
@@ -39577,7 +39577,7 @@
           "player_a": "Sandstorm",
           "player_b": "Hookfang",
           "player_a_rating_before": 1561,
-          "player_a_rating_after": 1575,
+          "player_a_rating_after": 1574,
           "player_b_rating_before": 1505,
           "player_b_rating_after": 1492
         },
@@ -39609,7 +39609,7 @@
           "player_a_rating_before": 1483,
           "player_a_rating_after": 1500,
           "player_b_rating_before": 1502,
-          "player_b_rating_after": 1486
+          "player_b_rating_after": 1485
         },
         {
           "event": "catc3lb",
@@ -39686,7 +39686,7 @@
           "timestamp": "2026-04-27T03:05:30",
           "player_a": "Sandstorm",
           "player_b": "Notdeadyet",
-          "player_a_rating_before": 1575,
+          "player_a_rating_before": 1574,
           "player_a_rating_after": 1589,
           "player_b_rating_before": 1540,
           "player_b_rating_after": 1525
@@ -39757,7 +39757,7 @@
           "player_a": "Sandstorm",
           "player_b": "Venator",
           "player_a_rating_before": 1572,
-          "player_a_rating_after": 1556,
+          "player_a_rating_after": 1555,
           "player_b_rating_before": 1571,
           "player_b_rating_after": 1587
         },
@@ -39796,7 +39796,7 @@
           "timestamp": "2026-08-15T20:41:28",
           "player_a": "Sandstorm",
           "player_b": "Slice To Meet You",
-          "player_a_rating_before": 1556,
+          "player_a_rating_before": 1555,
           "player_a_rating_after": 1566,
           "player_b_rating_before": 1427,
           "player_b_rating_after": 1417
@@ -39848,7 +39848,7 @@
           "player_b": "Laceration",
           "player_a_rating_before": 1533,
           "player_a_rating_after": 1547,
-          "player_b_rating_before": 1486,
+          "player_b_rating_before": 1485,
           "player_b_rating_after": 1472
         },
         {
@@ -40287,7 +40287,7 @@
           "player_a": "Sandstorm",
           "player_b": "Berry Blast",
           "player_a_rating_before": 1545,
-          "player_a_rating_after": 1560,
+          "player_a_rating_after": 1559,
           "player_b_rating_before": 1516,
           "player_b_rating_after": 1501
         },
@@ -40366,7 +40366,7 @@
           "timestamp": "2026-09-14T01:10:45",
           "player_a": "Sandstorm",
           "player_b": "Unknown Avenger",
-          "player_a_rating_before": 1560,
+          "player_a_rating_before": 1559,
           "player_a_rating_after": 1575,
           "player_b_rating_before": 1551,
           "player_b_rating_after": 1536
@@ -40457,7 +40457,7 @@
           "player_a": "Sandstorm",
           "player_b": "Roadster",
           "player_a_rating_before": 1562,
-          "player_a_rating_after": 1547,
+          "player_a_rating_after": 1546,
           "player_b_rating_before": 1577,
           "player_b_rating_after": 1593
         },
@@ -40716,12 +40716,12 @@
           "percentage": 3.7
         },
         "C": {
-          "count": 88,
-          "percentage": 65.2
+          "count": 87,
+          "percentage": 64.4
         },
         "D": {
-          "count": 19,
-          "percentage": 14.1
+          "count": 20,
+          "percentage": 14.8
         },
         "F": {
           "count": 8,
@@ -40732,7 +40732,7 @@
     },
     "12lb": {
       "metadata": {
-        "generated_at": "2026-12-28T08:55:41.906989",
+        "generated_at": "2026-12-29T10:05:25.842341",
         "generator": "SCAR_ELO Calculator",
         "version": "1.0",
         "elo_parameters": {
@@ -40792,15 +40792,15 @@
             1538,
             1549,
             1559,
-            1570,
+            1569,
             1582,
             1594,
-            1607,
-            1619,
-            1629,
+            1606,
+            1618,
+            1628,
             1639,
             1649,
-            1659,
+            1658,
             1666
           ]
         },
@@ -40870,7 +40870,7 @@
             1525,
             1514,
             1524,
-            1535,
+            1534,
             1545,
             1555,
             1543
@@ -40902,14 +40902,14 @@
             1500,
             1490,
             1506,
-            1522,
+            1521,
             1509,
             1526,
             1514,
             1529,
             1544,
             1528,
-            1545,
+            1544,
             1529
           ]
         },
@@ -41409,7 +41409,7 @@
             1489,
             1500,
             1489,
-            1503,
+            1504,
             1487,
             1503,
             1487
@@ -41460,7 +41460,7 @@
         },
         {
           "name": "PARASITE",
-          "current_rating": 1476,
+          "current_rating": 1477,
           "fights": 6,
           "tier": "D",
           "rating_history": [
@@ -41470,7 +41470,7 @@
             1488,
             1504,
             1492,
-            1476
+            1477
           ]
         },
         {
@@ -41522,21 +41522,10 @@
           ]
         },
         {
-          "name": "Global Pounding",
-          "current_rating": 1465,
-          "fights": 2,
-          "tier": "D",
-          "rating_history": [
-            1500,
-            1484,
-            1465
-          ]
-        },
-        {
           "name": "Fist Bump",
           "current_rating": 1465,
           "fights": 14,
-          "tier": "F",
+          "tier": "D",
           "rating_history": [
             1500,
             1498,
@@ -41552,6 +41541,17 @@
             1490,
             1486,
             1475,
+            1465
+          ]
+        },
+        {
+          "name": "Global Pounding",
+          "current_rating": 1465,
+          "fights": 2,
+          "tier": "D",
+          "rating_history": [
+            1500,
+            1484,
             1465
           ]
         },
@@ -41608,13 +41608,13 @@
           "tier": "F",
           "rating_history": [
             1500,
-            1488,
+            1489,
             1478,
-            1463,
-            1448,
+            1464,
+            1449,
             1435,
             1453,
-            1470,
+            1471,
             1456,
             1441,
             1427
@@ -42698,7 +42698,7 @@
           "player_a": "Double Trouble",
           "player_b": "Toobrichard",
           "player_a_rating_before": 1496,
-          "player_a_rating_after": 1492,
+          "player_a_rating_after": 1493,
           "player_b_rating_before": 1500,
           "player_b_rating_after": 1504
         },
@@ -42818,7 +42818,7 @@
           "player_a": "PARASITE",
           "player_b": "Fist Bump",
           "player_a_rating_before": 1500,
-          "player_a_rating_after": 1511,
+          "player_a_rating_after": 1510,
           "player_b_rating_before": 1486,
           "player_b_rating_after": 1476
         },
@@ -42869,7 +42869,7 @@
           "player_b": "PARASITE",
           "player_a_rating_before": 1528,
           "player_a_rating_after": 1539,
-          "player_b_rating_before": 1511,
+          "player_b_rating_before": 1510,
           "player_b_rating_after": 1500
         },
         {
@@ -42990,7 +42990,7 @@
           "player_a_rating_before": 1525,
           "player_a_rating_after": 1515,
           "player_b_rating_before": 1545,
-          "player_b_rating_after": 1556
+          "player_b_rating_after": 1555
         },
         {
           "event": "MFOC12lb2025",
@@ -42998,8 +42998,8 @@
           "player_a": "Creature",
           "player_b": "Whomper",
           "player_a_rating_before": 1526,
-          "player_a_rating_after": 1538,
-          "player_b_rating_before": 1556,
+          "player_a_rating_after": 1537,
+          "player_b_rating_before": 1555,
           "player_b_rating_after": 1544
         },
         {
@@ -43009,7 +43009,7 @@
           "player_b": "Creature",
           "player_a_rating_before": 1560,
           "player_a_rating_after": 1570,
-          "player_b_rating_before": 1538,
+          "player_b_rating_before": 1537,
           "player_b_rating_after": 1527
         },
         {
@@ -43058,7 +43058,7 @@
           "player_a": "Full Court",
           "player_b": "PARASITE",
           "player_a_rating_before": 1582,
-          "player_a_rating_after": 1595,
+          "player_a_rating_after": 1594,
           "player_b_rating_before": 1505,
           "player_b_rating_after": 1493
         },
@@ -43107,7 +43107,7 @@
           "timestamp": "2025-12-20T16:48:07",
           "player_a": "Full Court",
           "player_b": "Toothless",
-          "player_a_rating_before": 1595,
+          "player_a_rating_before": 1594,
           "player_a_rating_after": 1607,
           "player_b_rating_before": 1522,
           "player_b_rating_after": 1510
@@ -43538,7 +43538,7 @@
           "player_a": "Full Court",
           "player_b": "Calvin",
           "player_a_rating_before": 1640,
-          "player_a_rating_after": 1650,
+          "player_a_rating_after": 1649,
           "player_b_rating_before": 1500,
           "player_b_rating_after": 1490
         },
@@ -43567,7 +43567,7 @@
           "timestamp": "2026-12-13T00:09:28",
           "player_a": "Full Court",
           "player_b": "Grizz",
-          "player_a_rating_before": 1650,
+          "player_a_rating_before": 1649,
           "player_a_rating_after": 1659,
           "player_b_rating_before": 1495,
           "player_b_rating_after": 1486
@@ -43588,7 +43588,7 @@
           "player_a": "Full Court",
           "player_b": "Drippy",
           "player_a_rating_before": 1659,
-          "player_a_rating_after": 1667,
+          "player_a_rating_after": 1666,
           "player_b_rating_before": 1453,
           "player_b_rating_after": 1445
         },
@@ -43608,7 +43608,7 @@
           "player_a": "Grizz",
           "player_b": "Drippy",
           "player_a_rating_before": 1502,
-          "player_a_rating_after": 1484,
+          "player_a_rating_after": 1483,
           "player_b_rating_before": 1445,
           "player_b_rating_after": 1464
         },
@@ -43641,19 +43641,19 @@
           "percentage": 60.8
         },
         "D": {
-          "count": 7,
-          "percentage": 13.7
+          "count": 8,
+          "percentage": 15.7
         },
         "F": {
-          "count": 5,
-          "percentage": 9.8
+          "count": 4,
+          "percentage": 7.8
         }
       },
       "weight_class": "12lb"
     },
     "30lb": {
       "metadata": {
-        "generated_at": "2026-12-28T08:55:52.636872",
+        "generated_at": "2026-12-29T10:05:34.888919",
         "generator": "SCAR_ELO Calculator",
         "version": "1.0",
         "elo_parameters": {
@@ -43662,19 +43662,19 @@
         }
       },
       "summary": {
-        "total_fights": 144,
-        "total_robots": 45,
-        "average_fights_per_robot": 3.2,
+        "total_fights": 141,
+        "total_robots": 42,
+        "average_fights_per_robot": 3.357142857142857,
         "mean_rating": 1501,
         "median_rating": 1497,
-        "standard_deviation": 32.9,
+        "standard_deviation": 33.3,
         "tier_thresholds": {
-          "S": 1565,
-          "A": 1532,
+          "S": 1566,
+          "A": 1533,
           "B": 1516,
           "C": 1483,
-          "D": 1467,
-          "F": 1434
+          "D": 1466,
+          "F": 1433
         }
       },
       "robots": [
@@ -43757,9 +43757,9 @@
             1515,
             1525,
             1536,
-            1525,
-            1536,
-            1547,
+            1524,
+            1535,
+            1546,
             1560,
             1542,
             1555,
@@ -43791,18 +43791,7 @@
             1500,
             1516,
             1532,
-            1547,
-            1531
-          ]
-        },
-        {
-          "name": "Corpus Catllosum",
-          "current_rating": 1531,
-          "fights": 2,
-          "tier": "B",
-          "rating_history": [
-            1500,
-            1516,
+            1546,
             1531
           ]
         },
@@ -43849,7 +43838,7 @@
             1503,
             1507,
             1511,
-            1515,
+            1514,
             1518,
             1514,
             1503,
@@ -43976,17 +43965,6 @@
             1515,
             1531,
             1515,
-            1500
-          ]
-        },
-        {
-          "name": "Moose",
-          "current_rating": 1500,
-          "fights": 2,
-          "tier": "C",
-          "rating_history": [
-            1500,
-            1484,
             1500
           ]
         },
@@ -44282,17 +44260,6 @@
             1470,
             1485,
             1471
-          ]
-        },
-        {
-          "name": "Rollout",
-          "current_rating": 1468,
-          "fights": 2,
-          "tier": "D",
-          "rating_history": [
-            1500,
-            1484,
-            1468
           ]
         },
         {
@@ -44855,7 +44822,7 @@
           "player_a": "Aethon",
           "player_b": "Propeller",
           "player_a_rating_before": 1504,
-          "player_a_rating_after": 1508,
+          "player_a_rating_after": 1507,
           "player_b_rating_before": 1501,
           "player_b_rating_after": 1497
         },
@@ -44877,7 +44844,7 @@
           "player_a_rating_before": 1500,
           "player_a_rating_after": 1504,
           "player_b_rating_before": 1496,
-          "player_b_rating_after": 1492
+          "player_b_rating_after": 1493
         },
         {
           "event": "BBB30lbfc",
@@ -44897,7 +44864,7 @@
           "player_a_rating_before": 1500,
           "player_a_rating_after": 1496,
           "player_b_rating_before": 1504,
-          "player_b_rating_after": 1508
+          "player_b_rating_after": 1507
         },
         {
           "event": "BBB30lbfc",
@@ -44927,7 +44894,7 @@
           "player_a_rating_before": 1501,
           "player_a_rating_after": 1497,
           "player_b_rating_before": 1504,
-          "player_b_rating_after": 1508
+          "player_b_rating_after": 1507
         },
         {
           "event": "BBB30lbfc",
@@ -44936,7 +44903,7 @@
           "player_b": "Aethon",
           "player_a_rating_before": 1507,
           "player_a_rating_after": 1503,
-          "player_b_rating_before": 1508,
+          "player_b_rating_before": 1507,
           "player_b_rating_after": 1511
         },
         {
@@ -44946,7 +44913,7 @@
           "player_b": "SMALL",
           "player_a_rating_before": 1504,
           "player_a_rating_after": 1508,
-          "player_b_rating_before": 1508,
+          "player_b_rating_before": 1507,
           "player_b_rating_after": 1504
         },
         {
@@ -44966,7 +44933,7 @@
           "player_b": "Super Obliterator 3000",
           "player_a_rating_before": 1504,
           "player_a_rating_after": 1500,
-          "player_b_rating_before": 1508,
+          "player_b_rating_before": 1507,
           "player_b_rating_after": 1511
         },
         {
@@ -45027,7 +44994,7 @@
           "player_a_rating_before": 1515,
           "player_a_rating_after": 1526,
           "player_b_rating_before": 1500,
-          "player_b_rating_after": 1489
+          "player_b_rating_after": 1490
         },
         {
           "event": "MFOC30lb2025",
@@ -45067,7 +45034,7 @@
           "player_a_rating_before": 1503,
           "player_a_rating_after": 1514,
           "player_b_rating_before": 1489,
-          "player_b_rating_after": 1478
+          "player_b_rating_after": 1479
         },
         {
           "event": "MFOC30lb2025",
@@ -45075,7 +45042,7 @@
           "player_a": "Wedge 9 And Wedge 10",
           "player_b": "Helicopter Wedge",
           "player_a_rating_before": 1506,
-          "player_a_rating_after": 1518,
+          "player_a_rating_after": 1517,
           "player_b_rating_before": 1511,
           "player_b_rating_after": 1500
         },
@@ -45094,7 +45061,7 @@
           "timestamp": "2025-09-14T11:48:43",
           "player_a": "Wedge 9 And Wedge 10",
           "player_b": "Baphomutt",
-          "player_a_rating_before": 1518,
+          "player_a_rating_before": 1517,
           "player_a_rating_after": 1528,
           "player_b_rating_before": 1511,
           "player_b_rating_after": 1500
@@ -45114,7 +45081,7 @@
           "timestamp": "2025-09-14T12:19:53",
           "player_a": "Professor Wasp",
           "player_b": "Malware",
-          "player_a_rating_before": 1489,
+          "player_a_rating_before": 1490,
           "player_a_rating_after": 1500,
           "player_b_rating_before": 1489,
           "player_b_rating_after": 1478
@@ -45127,7 +45094,7 @@
           "player_a_rating_before": 1536,
           "player_a_rating_after": 1525,
           "player_b_rating_before": 1528,
-          "player_b_rating_after": 1540
+          "player_b_rating_after": 1539
         },
         {
           "event": "MFOC30lb2025",
@@ -45155,7 +45122,7 @@
           "player_a": "Kablooey Tango",
           "player_b": "Super Obliterator 3000",
           "player_a_rating_before": 1501,
-          "player_a_rating_after": 1513,
+          "player_a_rating_after": 1512,
           "player_b_rating_before": 1524,
           "player_b_rating_after": 1513
         },
@@ -45165,7 +45132,7 @@
           "player_a": "Baphomutt",
           "player_b": "Glaive",
           "player_a_rating_before": 1500,
-          "player_a_rating_after": 1489,
+          "player_a_rating_after": 1490,
           "player_b_rating_before": 1511,
           "player_b_rating_after": 1521
         },
@@ -45174,7 +45141,7 @@
           "timestamp": "2025-09-14T15:30:22",
           "player_a": "Kablooey Tango",
           "player_b": "Glaive",
-          "player_a_rating_before": 1513,
+          "player_a_rating_before": 1512,
           "player_a_rating_after": 1524,
           "player_b_rating_before": 1521,
           "player_b_rating_after": 1510
@@ -45194,7 +45161,7 @@
           "timestamp": "2025-09-14T16:33:21",
           "player_a": "Wedge 9 And Wedge 10",
           "player_b": "Lil Lash",
-          "player_a_rating_before": 1540,
+          "player_a_rating_before": 1539,
           "player_a_rating_after": 1528,
           "player_b_rating_before": 1536,
           "player_b_rating_after": 1547
@@ -45224,9 +45191,9 @@
           "timestamp": "2025-12-20T15:20:31",
           "player_a": "Baphomutt",
           "player_b": "Pooflinger",
-          "player_a_rating_before": 1489,
+          "player_a_rating_before": 1490,
           "player_a_rating_after": 1505,
-          "player_b_rating_before": 1478,
+          "player_b_rating_before": 1479,
           "player_b_rating_after": 1463
         },
         {
@@ -45237,7 +45204,7 @@
           "player_a_rating_before": 1520,
           "player_a_rating_after": 1504,
           "player_b_rating_before": 1516,
-          "player_b_rating_after": 1532
+          "player_b_rating_after": 1531
         },
         {
           "event": "D2D30lb",
@@ -45284,7 +45251,7 @@
           "timestamp": "2025-12-20T18:43:50",
           "player_a": "HSS",
           "player_b": "Persistence Of Memory",
-          "player_a_rating_before": 1532,
+          "player_a_rating_before": 1531,
           "player_a_rating_after": 1547,
           "player_b_rating_before": 1531,
           "player_b_rating_after": 1516
@@ -45355,9 +45322,9 @@
           "player_a": "Malware",
           "player_b": "Pooflinger",
           "player_a_rating_before": 1478,
-          "player_a_rating_after": 1493,
+          "player_a_rating_after": 1494,
           "player_b_rating_before": 1465,
-          "player_b_rating_after": 1449
+          "player_b_rating_after": 1450
         },
         {
           "event": "catc30lb",
@@ -45366,7 +45333,7 @@
           "player_b": "Pooflinger",
           "player_a_rating_before": 1474,
           "player_a_rating_after": 1489,
-          "player_b_rating_before": 1449,
+          "player_b_rating_before": 1450,
           "player_b_rating_after": 1435
         },
         {
@@ -45386,7 +45353,7 @@
           "player_b": "Malware",
           "player_a_rating_before": 1563,
           "player_a_rating_after": 1576,
-          "player_b_rating_before": 1493,
+          "player_b_rating_before": 1494,
           "player_b_rating_after": 1481
         },
         {
@@ -45565,7 +45532,7 @@
           "player_a": "HSS",
           "player_b": "Baphomutt",
           "player_a_rating_before": 1551,
-          "player_a_rating_after": 1566,
+          "player_a_rating_after": 1565,
           "player_b_rating_before": 1510,
           "player_b_rating_after": 1496
         },
@@ -45606,7 +45573,7 @@
           "player_b": "HSS",
           "player_a_rating_before": 1534,
           "player_a_rating_after": 1551,
-          "player_b_rating_before": 1566,
+          "player_b_rating_before": 1565,
           "player_b_rating_after": 1548
         },
         {
@@ -45637,7 +45604,7 @@
           "player_a_rating_before": 1551,
           "player_a_rating_after": 1536,
           "player_b_rating_before": 1565,
-          "player_b_rating_after": 1581
+          "player_b_rating_after": 1580
         },
         {
           "event": "dismember30lb",
@@ -45738,69 +45705,39 @@
           "player_a_rating_after": 1492,
           "player_b_rating_before": 1460,
           "player_b_rating_after": 1445
-        },
-        {
-          "event": "dismembersportsman",
-          "timestamp": "2026-12-26T19:05:24",
-          "player_a": "Moose",
-          "player_b": "Corpus Catllosum",
-          "player_a_rating_before": 1500,
-          "player_a_rating_after": 1484,
-          "player_b_rating_before": 1500,
-          "player_b_rating_after": 1516
-        },
-        {
-          "event": "dismembersportsman",
-          "timestamp": "2026-12-26T19:05:33",
-          "player_a": "Rollout",
-          "player_b": "Corpus Catllosum",
-          "player_a_rating_before": 1500,
-          "player_a_rating_after": 1485,
-          "player_b_rating_before": 1516,
-          "player_b_rating_after": 1531
-        },
-        {
-          "event": "dismembersportsman",
-          "timestamp": "2026-12-26T19:05:45",
-          "player_a": "Rollout",
-          "player_b": "Moose",
-          "player_a_rating_before": 1485,
-          "player_a_rating_after": 1469,
-          "player_b_rating_before": 1484,
-          "player_b_rating_after": 1500
         }
       ],
       "tier_distribution": {
         "S": {
           "count": 2,
-          "percentage": 4.4
+          "percentage": 4.8
         },
         "A": {
           "count": 3,
-          "percentage": 6.7
+          "percentage": 7.1
         },
         "B": {
-          "count": 3,
-          "percentage": 6.7
+          "count": 2,
+          "percentage": 4.8
         },
         "C": {
-          "count": 29,
-          "percentage": 64.4
+          "count": 28,
+          "percentage": 66.7
         },
         "D": {
-          "count": 4,
-          "percentage": 8.9
+          "count": 3,
+          "percentage": 7.1
         },
         "F": {
           "count": 4,
-          "percentage": 8.9
+          "percentage": 9.5
         }
       },
       "weight_class": "30lb"
     },
     "30lb_sportsman": {
       "metadata": {
-        "generated_at": "2026-12-28T08:55:57.661660",
+        "generated_at": "2026-12-29T10:05:40.912901",
         "generator": "SCAR_ELO Calculator",
         "version": "1.0",
         "elo_parameters": {
@@ -45809,19 +45746,19 @@
         }
       },
       "summary": {
-        "total_fights": 35,
-        "total_robots": 11,
-        "average_fights_per_robot": 3.1818181818181817,
+        "total_fights": 38,
+        "total_robots": 13,
+        "average_fights_per_robot": 2.923076923076923,
         "mean_rating": 1500,
         "median_rating": 1496,
-        "standard_deviation": 30.5,
+        "standard_deviation": 29.9,
         "tier_thresholds": {
-          "S": 1561,
-          "A": 1530,
-          "B": 1515,
-          "C": 1484,
-          "D": 1469,
-          "F": 1438
+          "S": 1559,
+          "A": 1529,
+          "B": 1514,
+          "C": 1485,
+          "D": 1470,
+          "F": 1440
         }
       },
       "robots": [
@@ -45845,17 +45782,28 @@
             1513,
             1516,
             1520,
-            1535,
+            1534,
             1548,
             1561,
             1576
           ]
         },
         {
+          "name": "Corpus Catllosum",
+          "current_rating": 1531,
+          "fights": 2,
+          "tier": "A",
+          "rating_history": [
+            1500,
+            1516,
+            1531
+          ]
+        },
+        {
           "name": "Corpus Capllosum",
           "current_rating": 1515,
           "fights": 3,
-          "tier": "C",
+          "tier": "B",
           "rating_history": [
             1500,
             1516,
@@ -45864,25 +45812,14 @@
           ]
         },
         {
-          "name": "Rollout",
-          "current_rating": 1509,
-          "fights": 13,
+          "name": "Moose",
+          "current_rating": 1500,
+          "fights": 2,
           "tier": "C",
           "rating_history": [
             1500,
-            1498,
-            1496,
-            1498,
-            1500,
-            1501,
-            1503,
-            1504,
-            1506,
-            1507,
-            1506,
-            1510,
-            1506,
-            1509
+            1484,
+            1500
           ]
         },
         {
@@ -45953,21 +45890,45 @@
         },
         {
           "name": "Persistence Of Memory (sportsman)",
-          "current_rating": 1488,
+          "current_rating": 1489,
           "fights": 3,
           "tier": "C",
           "rating_history": [
             1500,
             1496,
             1492,
-            1488
+            1489
+          ]
+        },
+        {
+          "name": "Rollout",
+          "current_rating": 1477,
+          "fights": 15,
+          "tier": "D",
+          "rating_history": [
+            1500,
+            1498,
+            1496,
+            1498,
+            1500,
+            1501,
+            1503,
+            1504,
+            1506,
+            1507,
+            1506,
+            1510,
+            1506,
+            1509,
+            1494,
+            1477
           ]
         },
         {
           "name": "DAD",
           "current_rating": 1469,
           "fights": 10,
-          "tier": "D",
+          "tier": "F",
           "rating_history": [
             1500,
             1498,
@@ -46302,7 +46263,7 @@
           "player_a": "Banana Smash",
           "player_b": "DAD",
           "player_a_rating_before": 1535,
-          "player_a_rating_after": 1549,
+          "player_a_rating_after": 1548,
           "player_b_rating_before": 1480,
           "player_b_rating_after": 1467
         },
@@ -46313,8 +46274,8 @@
           "player_b": "Banana Smash",
           "player_a_rating_before": 1484,
           "player_a_rating_after": 1471,
-          "player_b_rating_before": 1549,
-          "player_b_rating_after": 1562
+          "player_b_rating_before": 1548,
+          "player_b_rating_after": 1561
         },
         {
           "event": "MFOCSportsman2026",
@@ -46333,7 +46294,7 @@
           "player_b": "Banana Smash",
           "player_a_rating_before": 1530,
           "player_a_rating_after": 1515,
-          "player_b_rating_before": 1562,
+          "player_b_rating_before": 1561,
           "player_b_rating_after": 1576
         },
         {
@@ -46345,32 +46306,62 @@
           "player_a_rating_after": 1470,
           "player_b_rating_before": 1471,
           "player_b_rating_after": 1454
+        },
+        {
+          "event": "dismembersportsman",
+          "timestamp": "2026-12-26T19:05:24",
+          "player_a": "Moose",
+          "player_b": "Corpus Catllosum",
+          "player_a_rating_before": 1500,
+          "player_a_rating_after": 1484,
+          "player_b_rating_before": 1500,
+          "player_b_rating_after": 1516
+        },
+        {
+          "event": "dismembersportsman",
+          "timestamp": "2026-12-26T19:05:33",
+          "player_a": "Rollout",
+          "player_b": "Corpus Catllosum",
+          "player_a_rating_before": 1510,
+          "player_a_rating_after": 1494,
+          "player_b_rating_before": 1516,
+          "player_b_rating_after": 1532
+        },
+        {
+          "event": "dismembersportsman",
+          "timestamp": "2026-12-26T19:05:45",
+          "player_a": "Rollout",
+          "player_b": "Moose",
+          "player_a_rating_before": 1494,
+          "player_a_rating_after": 1478,
+          "player_b_rating_before": 1484,
+          "player_b_rating_after": 1500
         }
       ],
       "tier_distribution": {
         "S": {
           "count": 1,
-          "percentage": 9.1
+          "percentage": 7.7
         },
         "A": {
-          "count": 0,
-          "percentage": 0.0
+          "count": 1,
+          "percentage": 7.7
         },
         "B": {
-          "count": 0,
-          "percentage": 0.0
+          "count": 1,
+          "percentage": 7.7
         },
         "C": {
-          "count": 8,
-          "percentage": 72.7
+          "count": 7,
+          "percentage": 53.8
         },
         "D": {
           "count": 1,
-          "percentage": 9.1
+          "percentage": 7.7
         },
         "F": {
-          "count": 1,
-          "percentage": 9.1
+          "count": 2,
+          "percentage": 15.4
         }
       },
       "weight_class": "30lb_sportsman"
@@ -54284,26 +54275,6 @@
       "friendly_name": "December to Dismember",
       "weight_class": "30lb"
     },
-    "dismembersportsman": {
-      "bracket_id": "dismembersportsman",
-      "started_at": "2026-12-26T19:04:50.000+00:00",
-      "standings": [
-        {
-          "name": "Corpus Catllosum",
-          "rank": 1
-        },
-        {
-          "name": "Moose",
-          "rank": 2
-        },
-        {
-          "name": "Rollout",
-          "rank": 3
-        }
-      ],
-      "friendly_name": "December to Dismember",
-      "weight_class": "30lb"
-    },
     "BFLA30Sport": {
       "bracket_id": "BFLA30Sport",
       "started_at": "2023-11-19T19:09:19.298+01:00",
@@ -54448,6 +54419,26 @@
         }
       ],
       "friendly_name": "Maker Faire Orange County",
+      "weight_class": "30lb_sportsman"
+    },
+    "dismembersportsman": {
+      "bracket_id": "dismembersportsman",
+      "started_at": "2026-12-26T19:04:50.000+00:00",
+      "standings": [
+        {
+          "name": "Corpus Catllosum",
+          "rank": 1
+        },
+        {
+          "name": "Moose",
+          "rank": 2
+        },
+        {
+          "name": "Rollout",
+          "rank": 3
+        }
+      ],
+      "friendly_name": "December to Dismember",
       "weight_class": "30lb_sportsman"
     }
   }
